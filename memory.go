@@ -38,15 +38,6 @@ const TombstoneReasonAsked TombstoneReason = "asked"
 
 var TombstoneReasons = []TombstoneReason{TombstoneReasonAsked, TombstoneReason(ColdReasonPressure), TombstoneReason(ColdReasonSuperseded), TombstoneReason(ColdReasonExpired)}
 
-type Edge string
-
-const (
-	EdgeUpdates Edge = "updates"
-	EdgeExtends Edge = "extends"
-)
-
-var Edges = []Edge{EdgeUpdates, EdgeExtends}
-
 type Proposition struct {
 	Content    string `json:"content"`
 	IsStatic   bool   `json:"isStatic"`

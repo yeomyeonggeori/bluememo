@@ -234,7 +234,7 @@ reader to read it.
 ## Moving a store
 
 A store is one file and it is the whole memory. Copy it anywhere, open it, and
-the facts, their occurrences, their edges, their strengths, the notes they were
+the facts, their occurrences, their strengths, the notes they were
 settled from and the files are all there to read. An older file upgrades itself
 on open: the migrations run in order against `user_version`, so a store written
 months ago opens against today's schema without a step.
@@ -340,7 +340,7 @@ For each group, settling claims the group with a lease so two workers never proc
 | relation | effect |
 | --- | --- |
 | `unrelated` | inserted |
-| `extends` | inserted, and linked to the memory it adds detail to |
+| `extends` | inserted, and the memory it adds detail to stays live beside it |
 | `updates` | inserted, and the old memory goes cold as superseded |
 | `same` | the higher-rated wording stays live and is reinforced; the other goes cold |
 | `noise` | dropped: the judge rated the sentence 1, nothing worth keeping |

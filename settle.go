@@ -250,10 +250,10 @@ func (store *Store) applyJudgement(ctx context.Context, fresh Memory, embedding 
 		return store.keepTheBetterOne(ctx, fresh, embedding, candidates[judgement.TargetIndex].memory, report)
 	case RelationUpdates:
 		report.Superseded++
-		return store.insertAndRelate(ctx, fresh, embedding, candidates[judgement.TargetIndex].memory, EdgeUpdates, report)
+		return store.insertAndSupersede(ctx, fresh, embedding, candidates[judgement.TargetIndex].memory, report)
 	case RelationExtends:
 		report.Extended++
-		return store.insertAndRelate(ctx, fresh, embedding, candidates[judgement.TargetIndex].memory, EdgeExtends, report)
+		return store.insertAndRehearse(ctx, fresh, embedding, func(*sql.Tx) error { return nil }, report)
 	}
 	report.Inserted++
 	return store.insertAndRehearse(ctx, fresh, embedding, func(*sql.Tx) error { return nil }, report)
@@ -274,17 +274,9 @@ func (store *Store) keepTheBetterOne(ctx context.Context, fresh Memory, embeddin
 	}, report)
 }
 
-func (store *Store) insertAndRelate(ctx context.Context, fresh Memory, embedding []float32, target Memory, edge Edge, report *SettleReport) error {
+func (store *Store) insertAndSupersede(ctx context.Context, fresh Memory, embedding []float32, target Memory, report *SettleReport) error {
 	now := store.now()
 	return store.insertAndRehearse(ctx, fresh, embedding, func(transaction *sql.Tx) error {
-		if _, errorValue := transaction.ExecContext(ctx,
-			`insert or ignore into memory_edge (from_memory_id, to_memory_id, edge, created_at) values (?, ?, ?, ?)`,
-			fresh.MemoryID, target.MemoryID, edge, toMilliseconds(now)); errorValue != nil {
-			return errorValue
-		}
-		if edge != EdgeUpdates {
-			return nil
-		}
 		return supersede(ctx, transaction, target.MemoryID, fresh.MemoryID, now)
 	}, report)
 }
