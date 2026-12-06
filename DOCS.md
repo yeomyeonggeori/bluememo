@@ -461,7 +461,7 @@ Every field of `Configuration`, and what happens when it is left empty.
 
 | field | default | effect |
 | --- | --- | --- |
-| `Embedder` | none | without it, recall answers from text only and settling fails with `ErrNoEmbedder` |
+| `Embedder` | none | without it, recall answers from text only, and settling, storing a file and recalling files fail with `ErrNoEmbedder` |
 | `EmbeddingModel` | `""` | the name stamped on every vector; vectors with another name do not rank |
 | `Model` | none | required for settling (`ErrNoLanguageModel`) |
 | `Judge` | none | required for settling (`ErrNoJudge`) |

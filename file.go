@@ -131,6 +131,9 @@ func (store *Store) StoreFile(ctx context.Context, file File) error {
 	if errorValue != nil {
 		return errorValue
 	}
+	if store.configuration.Embedder == nil {
+		return ErrNoEmbedder
+	}
 	embedding, errorValue := store.configuration.Embedder.EmbedDocuments(ctx, []string{store.matchableText(file.Summary, file.OccurredAt, file.OccurredUntil)})
 	if errorValue != nil {
 		return fmt.Errorf("file summary embedding failed: %w", errorValue)
@@ -221,6 +224,9 @@ func (store *Store) File(ctx context.Context, fileID string) (File, error) {
 func (store *Store) RecallFiles(ctx context.Context, request FileRequest) ([]RecalledFile, error) {
 	if request.Text == "" {
 		return nil, ErrEmptyQuery
+	}
+	if store.configuration.Embedder == nil {
+		return nil, ErrNoEmbedder
 	}
 	query, errorValue := store.configuration.Embedder.EmbedQuery(ctx, request.Text)
 	if errorValue != nil {
