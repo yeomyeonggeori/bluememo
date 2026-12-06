@@ -18,7 +18,7 @@ const (
 var (
 	ErrNoLanguageModel = errors.New("settling needs a language model")
 	ErrNoJudge         = errors.New("settling needs a judge")
-	ErrNoEmbedder      = errors.New("settling needs an embedder")
+	ErrNoEmbedder      = errors.New("no embedder is configured")
 )
 
 type SettleReport struct {

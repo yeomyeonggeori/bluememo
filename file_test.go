@@ -144,6 +144,17 @@ func TestAFileWithoutASummaryIsRefused(t *testing.T) {
 	}
 }
 
+func TestAStoreWithoutAnEmbedderSaysSoForFiles(t *testing.T) {
+	testFixture := newFixture(t, func(configuration *bluememo.Configuration) { configuration.Embedder = nil })
+	if errorValue := testFixture.store.StoreFile(context.Background(), contractFile()); !errors.Is(errorValue, bluememo.ErrNoEmbedder) {
+		t.Fatalf("storing a file without an embedder: %v", errorValue)
+	}
+	_, errorValue := testFixture.store.RecallFiles(context.Background(), bluememo.FileRequest{Text: "contract"})
+	if !errors.Is(errorValue, bluememo.ErrNoEmbedder) {
+		t.Fatalf("recalling files without an embedder: %v", errorValue)
+	}
+}
+
 func TestAFileOfAnUnknownMediumIsRefused(t *testing.T) {
 	testFixture := newFixture(t)
 	file := contractFile()
