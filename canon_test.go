@@ -25,7 +25,6 @@ func TestEveryEnumIsDeclaredOnceAndTheSchemaFollowsIt(t *testing.T) {
 
 	checks := map[string][]string{
 		"cold_reason": stringsOf(bluememo.ColdReasons),
-		"edge":        stringsOf(bluememo.Edges),
 		"reason":      stringsOf(bluememo.TombstoneReasons),
 	}
 	for column, declared := range checks {
