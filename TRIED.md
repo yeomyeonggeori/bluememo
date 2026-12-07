@@ -965,3 +965,28 @@ and at 50 from 0.785 to 0.908. Under the harness's own grade the rate is flat
 from 12 to 50; under the regrade it rises with the limit. The instruction in the
 harness is unchanged, so a comparison of decline rates between two arms that
 show different memories carries this error.
+
+## Record rows rewritten as sentences for the judge
+
+A store standing on a host's record sees the record's rows as compact JSON
+objects, keys and identifiers included. The hypothesis was that the judge
+would recognise a statement as known more often if each row were first
+written as a sentence by the record's owner, so that `endDate` read as a
+deadline and `in_progress` as under way.
+
+`record_row_eval_test.go` with `testdata/record-row-eval.json` holds thirty
+cases over tasks, attendance, people, deals and activities: fifteen
+restatements of a row and fifteen that update, extend or have nothing to do
+with one. Each case is judged twice with the same candidates, once as rows
+and once as sentences. Three runs with `~typesafe/jev-latest`:
+
+| arm | same known | other called same | relation right |
+| --- | --- | --- | --- |
+| rows | 12, 12, 14 / 15 | 0 / 15 each run | 25, 25, 27 / 30 |
+| sentences | 11, 11, 11 / 15 | 0 / 15 each run | 23, 23, 25 / 30 |
+
+Rows did as well or better in every run, and neither arm ever called a
+different fact the same. The judge reads a row's field names well enough. The
+sentences were templates written for this measurement; a better template
+might close the gap but would not open one large enough to pay for a writer
+per kind of record. **The record reaches the judge as it answered.**
