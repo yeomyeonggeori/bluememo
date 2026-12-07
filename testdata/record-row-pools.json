@@ -1,0 +1,329 @@
+{
+ "pools": {
+  "task": [
+   "{\"business\":\"알파사업\",\"canDelete\":true,\"canUpdate\":true,\"content\":\"가입 화면 문구 정리\",\"createdAt\":\"2026-11-20T01:02:03.123456+00:00\",\"endDate\":\"2026-12-11\",\"opportunityID\":\"\",\"organizationID\":\"\",\"ownerID\":\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\",\"ownerName\":\"박예시\",\"parentTaskID\":\"\",\"participantIDs\":[\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\"],\"participantNames\":[\"박예시\"],\"participantPresentations\":[{\"displayName\":\"박예시\",\"email\":\"park@example.com\",\"mention\":\"@박예시\",\"personID\":\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\"}],\"requesterID\":\"\",\"requesterName\":\"\",\"size\":\"S\",\"startDate\":\"\",\"status\":\"planned\",\"taskID\":\"17156075-1715-4715-8156-171560751715\",\"type\":\"개선\",\"weekCode\":\"\"}",
+   "{\"business\":\"알파사업\",\"canDelete\":true,\"canUpdate\":true,\"content\":\"요금제 개편 가격 페이지 반영\",\"createdAt\":\"2026-11-20T01:02:03.123456+00:00\",\"endDate\":\"2026-12-04\",\"opportunityID\":\"\",\"organizationID\":\"\",\"ownerID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"ownerName\":\"이샘플\",\"parentTaskID\":\"\",\"participantIDs\":[\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\"],\"participantNames\":[\"이샘플\",\"박예시\"],\"participantPresentations\":[{\"displayName\":\"이샘플\",\"email\":\"sample@example.com\",\"mention\":\"@이샘플\",\"personID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\"},{\"displayName\":\"박예시\",\"email\":\"park@example.com\",\"mention\":\"@박예시\",\"personID\":\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\"}],\"requesterID\":\"\",\"requesterName\":\"\",\"size\":\"L\",\"startDate\":\"2026-12-01\",\"status\":\"in_progress\",\"taskID\":\"78dde6c4-78dd-48dd-8dde-78dde6c478dd\",\"type\":\"기능\",\"weekCode\":\"\"}",
+   "{\"business\":\"알파사업\",\"canDelete\":true,\"canUpdate\":true,\"content\":\"결제 오류 알림 수정\",\"createdAt\":\"2026-11-20T01:02:03.123456+00:00\",\"endDate\":\"2026-12-09\",\"opportunityID\":\"\",\"organizationID\":\"\",\"ownerID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"ownerName\":\"이샘플\",\"parentTaskID\":\"\",\"participantIDs\":[\"9e3779b1-9e37-4e37-8377-9e3779b19e37\"],\"participantNames\":[\"이샘플\"],\"participantPresentations\":[{\"displayName\":\"이샘플\",\"email\":\"sample@example.com\",\"mention\":\"@이샘플\",\"personID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\"}],\"requesterID\":\"\",\"requesterName\":\"\",\"size\":\"S\",\"startDate\":\"\",\"status\":\"planned\",\"taskID\":\"538453d7-5384-4384-8845-538453d75384\",\"type\":\"수정\",\"weekCode\":\"\"}",
+   "{\"business\":\"베타랩\",\"canDelete\":true,\"canUpdate\":true,\"content\":\"분기 보고서 작성\",\"createdAt\":\"2026-11-20T01:02:03.123456+00:00\",\"endDate\":\"2026-11-27\",\"opportunityID\":\"\",\"organizationID\":\"\",\"ownerID\":\"daa66d13-daa6-4aa6-8a66-daa66d13daa6\",\"ownerName\":\"최견본\",\"parentTaskID\":\"\",\"participantIDs\":[\"daa66d13-daa6-4aa6-8a66-daa66d13daa6\"],\"participantNames\":[\"최견본\"],\"participantPresentations\":[{\"displayName\":\"최견본\",\"email\":\"choi@example.com\",\"mention\":\"@최견본\",\"personID\":\"daa66d13-daa6-4aa6-8a66-daa66d13daa6\"}],\"requesterID\":\"\",\"requesterName\":\"\",\"size\":\"M\",\"startDate\":\"2026-11-23\",\"status\":\"completed\",\"taskID\":\"b54cda26-b54c-454c-84cd-b54cda26b54c\",\"type\":\"기획\",\"weekCode\":\"\"}",
+   "{\"business\":\"베타랩\",\"canDelete\":true,\"canUpdate\":true,\"content\":\"요금제 안내 메일 발송\",\"createdAt\":\"2026-11-20T01:02:03.123456+00:00\",\"endDate\":\"2026-12-10\",\"opportunityID\":\"\",\"organizationID\":\"\",\"ownerID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"ownerName\":\"이샘플\",\"parentTaskID\":\"\",\"participantIDs\":[\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\"],\"participantNames\":[\"이샘플\",\"박예시\"],\"participantPresentations\":[{\"displayName\":\"이샘플\",\"email\":\"sample@example.com\",\"mention\":\"@이샘플\",\"personID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\"},{\"displayName\":\"박예시\",\"email\":\"park@example.com\",\"mention\":\"@박예시\",\"personID\":\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\"}],\"requesterID\":\"\",\"requesterName\":\"\",\"size\":\"S\",\"startDate\":\"\",\"status\":\"planned\",\"taskID\":\"c6ef3620-c6ef-46ef-8ef3-c6ef3620c6ef\",\"type\":\"기능\",\"weekCode\":\"\"}",
+   "{\"business\":\"알파사업\",\"canDelete\":true,\"canUpdate\":true,\"content\":\"가격 정책 회의 자료 준비\",\"createdAt\":\"2026-11-20T01:02:03.123456+00:00\",\"endDate\":\"2026-12-11\",\"opportunityID\":\"\",\"organizationID\":\"\",\"ownerID\":\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\",\"ownerName\":\"박예시\",\"parentTaskID\":\"\",\"participantIDs\":[\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\"],\"participantNames\":[\"박예시\"],\"participantPresentations\":[{\"displayName\":\"박예시\",\"email\":\"park@example.com\",\"mention\":\"@박예시\",\"personID\":\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\"}],\"requesterID\":\"\",\"requesterName\":\"\",\"size\":\"M\",\"startDate\":\"2026-12-02\",\"status\":\"in_progress\",\"taskID\":\"6526afd1-6526-4526-826a-6526afd16526\",\"type\":\"개선\",\"weekCode\":\"\"}",
+   "{\"business\":\"알파사업\",\"canDelete\":true,\"canUpdate\":true,\"content\":\"결제 페이지 속도 개선\",\"createdAt\":\"2026-11-20T01:02:03.123456+00:00\",\"endDate\":\"2026-12-12\",\"opportunityID\":\"\",\"organizationID\":\"\",\"ownerID\":\"daa66d13-daa6-4aa6-8a66-daa66d13daa6\",\"ownerName\":\"최견본\",\"parentTaskID\":\"\",\"participantIDs\":[\"daa66d13-daa6-4aa6-8a66-daa66d13daa6\"],\"participantNames\":[\"최견본\"],\"participantPresentations\":[{\"displayName\":\"최견본\",\"email\":\"choi@example.com\",\"mention\":\"@최견본\",\"personID\":\"daa66d13-daa6-4aa6-8a66-daa66d13daa6\"}],\"requesterID\":\"\",\"requesterName\":\"\",\"size\":\"L\",\"startDate\":\"\",\"status\":\"completed\",\"taskID\":\"035e2982-035e-435e-85e2-035e2982035e\",\"type\":\"수정\",\"weekCode\":\"\"}",
+   "{\"business\":\"알파사업\",\"canDelete\":true,\"canUpdate\":true,\"content\":\"가입 이벤트 배너 제작\",\"createdAt\":\"2026-11-20T01:02:03.123456+00:00\",\"endDate\":\"2026-12-13\",\"opportunityID\":\"\",\"organizationID\":\"\",\"ownerID\":\"d5336898-d533-4533-8336-d5336898d533\",\"ownerName\":\"정예제\",\"parentTaskID\":\"\",\"participantIDs\":[\"d5336898-d533-4533-8336-d5336898d533\",\"736ae249-736a-436a-86ae-736ae249736a\"],\"participantNames\":[\"정예제\",\"한모의\"],\"participantPresentations\":[{\"displayName\":\"정예제\",\"email\":\"user24@example.com\",\"mention\":\"@정예제\",\"personID\":\"d5336898-d533-4533-8336-d5336898d533\"},{\"displayName\":\"한모의\",\"email\":\"user25@example.com\",\"mention\":\"@한모의\",\"personID\":\"736ae249-736a-436a-86ae-736ae249736a\"}],\"requesterID\":\"\",\"requesterName\":\"\",\"size\":\"S\",\"startDate\":\"2026-12-04\",\"status\":\"planned\",\"taskID\":\"a195a333-a195-4195-895a-a195a333a195\",\"type\":\"기획\",\"weekCode\":\"\"}",
+   "{\"business\":\"베타랩\",\"canDelete\":true,\"canUpdate\":true,\"content\":\"분기 매출 정리\",\"createdAt\":\"2026-11-20T01:02:03.123456+00:00\",\"endDate\":\"2026-12-14\",\"opportunityID\":\"\",\"organizationID\":\"\",\"ownerID\":\"736ae249-736a-436a-86ae-736ae249736a\",\"ownerName\":\"한모의\",\"parentTaskID\":\"\",\"participantIDs\":[\"736ae249-736a-436a-86ae-736ae249736a\"],\"participantNames\":[\"한모의\"],\"participantPresentations\":[{\"displayName\":\"한모의\",\"email\":\"user25@example.com\",\"mention\":\"@한모의\",\"personID\":\"736ae249-736a-436a-86ae-736ae249736a\"}],\"requesterID\":\"\",\"requesterName\":\"\",\"size\":\"M\",\"startDate\":\"\",\"status\":\"in_progress\",\"taskID\":\"3fcd1ce4-3fcd-4fcd-8cd1-3fcd1ce43fcd\",\"type\":\"디자인\",\"weekCode\":\"\"}",
+   "{\"business\":\"알파사업\",\"canDelete\":true,\"canUpdate\":true,\"content\":\"고객 문의 답변 템플릿 정리\",\"createdAt\":\"2026-11-20T01:02:03.123456+00:00\",\"endDate\":\"2026-12-15\",\"opportunityID\":\"\",\"organizationID\":\"\",\"ownerID\":\"11a25bfa-11a2-41a2-8a25-11a25bfa11a2\",\"ownerName\":\"오가상\",\"parentTaskID\":\"\",\"participantIDs\":[\"11a25bfa-11a2-41a2-8a25-11a25bfa11a2\"],\"participantNames\":[\"오가상\"],\"participantPresentations\":[{\"displayName\":\"오가상\",\"email\":\"user26@example.com\",\"mention\":\"@오가상\",\"personID\":\"11a25bfa-11a2-41a2-8a25-11a25bfa11a2\"}],\"requesterID\":\"\",\"requesterName\":\"\",\"size\":\"L\",\"startDate\":\"2026-12-06\",\"status\":\"completed\",\"taskID\":\"de049695-de04-4e04-8049-de049695de04\",\"type\":\"마케팅\",\"weekCode\":\"\"}",
+   "{\"business\":\"알파사업\",\"canDelete\":true,\"canUpdate\":true,\"content\":\"개인정보 처리방침 개정\",\"createdAt\":\"2026-11-20T01:02:03.123456+00:00\",\"endDate\":\"2026-12-16\",\"opportunityID\":\"\",\"organizationID\":\"\",\"ownerID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"ownerName\":\"이샘플\",\"parentTaskID\":\"\",\"participantIDs\":[\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\"],\"participantNames\":[\"이샘플\",\"박예시\"],\"participantPresentations\":[{\"displayName\":\"이샘플\",\"email\":\"sample@example.com\",\"mention\":\"@이샘플\",\"personID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\"},{\"displayName\":\"박예시\",\"email\":\"park@example.com\",\"mention\":\"@박예시\",\"personID\":\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\"}],\"requesterID\":\"\",\"requesterName\":\"\",\"size\":\"S\",\"startDate\":\"\",\"status\":\"planned\",\"taskID\":\"7c3c1046-7c3c-4c3c-83c1-7c3c10467c3c\",\"type\":\"기능\",\"weekCode\":\"\"}",
+   "{\"business\":\"알파사업\",\"canDelete\":true,\"canUpdate\":true,\"content\":\"신규 요금제 FAQ 작성\",\"createdAt\":\"2026-11-20T01:02:03.123456+00:00\",\"endDate\":\"2026-12-17\",\"opportunityID\":\"\",\"organizationID\":\"\",\"ownerID\":\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\",\"ownerName\":\"박예시\",\"parentTaskID\":\"\",\"participantIDs\":[\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\"],\"participantNames\":[\"박예시\"],\"participantPresentations\":[{\"displayName\":\"박예시\",\"email\":\"park@example.com\",\"mention\":\"@박예시\",\"personID\":\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\"}],\"requesterID\":\"\",\"requesterName\":\"\",\"size\":\"M\",\"startDate\":\"2026-12-08\",\"status\":\"in_progress\",\"taskID\":\"1a7389f7-1a73-4a73-8738-1a7389f71a73\",\"type\":\"개선\",\"weekCode\":\"\"}",
+   "{\"business\":\"베타랩\",\"canDelete\":true,\"canUpdate\":true,\"content\":\"결제 실패 재시도 로직 검토\",\"createdAt\":\"2026-11-20T01:02:03.123456+00:00\",\"endDate\":\"2026-12-18\",\"opportunityID\":\"\",\"organizationID\":\"\",\"ownerID\":\"daa66d13-daa6-4aa6-8a66-daa66d13daa6\",\"ownerName\":\"최견본\",\"parentTaskID\":\"\",\"participantIDs\":[\"daa66d13-daa6-4aa6-8a66-daa66d13daa6\"],\"participantNames\":[\"최견본\"],\"participantPresentations\":[{\"displayName\":\"최견본\",\"email\":\"choi@example.com\",\"mention\":\"@최견본\",\"personID\":\"daa66d13-daa6-4aa6-8a66-daa66d13daa6\"}],\"requesterID\":\"\",\"requesterName\":\"\",\"size\":\"L\",\"startDate\":\"\",\"status\":\"completed\",\"taskID\":\"b8ab03a8-b8ab-48ab-8ab0-b8ab03a8b8ab\",\"type\":\"수정\",\"weekCode\":\"\"}",
+   "{\"business\":\"알파사업\",\"canDelete\":true,\"canUpdate\":true,\"content\":\"온보딩 메일 문구 수정\",\"createdAt\":\"2026-11-20T01:02:03.123456+00:00\",\"endDate\":\"2026-12-19\",\"opportunityID\":\"\",\"organizationID\":\"\",\"ownerID\":\"d5336898-d533-4533-8336-d5336898d533\",\"ownerName\":\"정예제\",\"parentTaskID\":\"\",\"participantIDs\":[\"d5336898-d533-4533-8336-d5336898d533\",\"736ae249-736a-436a-86ae-736ae249736a\"],\"participantNames\":[\"정예제\",\"한모의\"],\"participantPresentations\":[{\"displayName\":\"정예제\",\"email\":\"user24@example.com\",\"mention\":\"@정예제\",\"personID\":\"d5336898-d533-4533-8336-d5336898d533\"},{\"displayName\":\"한모의\",\"email\":\"user25@example.com\",\"mention\":\"@한모의\",\"personID\":\"736ae249-736a-436a-86ae-736ae249736a\"}],\"requesterID\":\"\",\"requesterName\":\"\",\"size\":\"S\",\"startDate\":\"2026-12-02\",\"status\":\"planned\",\"taskID\":\"56e27d59-56e2-46e2-8e27-56e27d5956e2\",\"type\":\"기획\",\"weekCode\":\"\"}",
+   "{\"business\":\"알파사업\",\"canDelete\":true,\"canUpdate\":true,\"content\":\"채용 공고 게시\",\"createdAt\":\"2026-11-20T01:02:03.123456+00:00\",\"endDate\":\"2026-12-20\",\"opportunityID\":\"\",\"organizationID\":\"\",\"ownerID\":\"736ae249-736a-436a-86ae-736ae249736a\",\"ownerName\":\"한모의\",\"parentTaskID\":\"\",\"participantIDs\":[\"736ae249-736a-436a-86ae-736ae249736a\"],\"participantNames\":[\"한모의\"],\"participantPresentations\":[{\"displayName\":\"한모의\",\"email\":\"user25@example.com\",\"mention\":\"@한모의\",\"personID\":\"736ae249-736a-436a-86ae-736ae249736a\"}],\"requesterID\":\"\",\"requesterName\":\"\",\"size\":\"M\",\"startDate\":\"\",\"status\":\"in_progress\",\"taskID\":\"f519f70a-f519-4519-819f-f519f70af519\",\"type\":\"디자인\",\"weekCode\":\"\"}",
+   "{\"business\":\"알파사업\",\"canDelete\":true,\"canUpdate\":true,\"content\":\"사무실 이전 견적 비교\",\"createdAt\":\"2026-11-20T01:02:03.123456+00:00\",\"endDate\":\"2026-12-21\",\"opportunityID\":\"\",\"organizationID\":\"\",\"ownerID\":\"11a25bfa-11a2-41a2-8a25-11a25bfa11a2\",\"ownerName\":\"오가상\",\"parentTaskID\":\"\",\"participantIDs\":[\"11a25bfa-11a2-41a2-8a25-11a25bfa11a2\"],\"participantNames\":[\"오가상\"],\"participantPresentations\":[{\"displayName\":\"오가상\",\"email\":\"user26@example.com\",\"mention\":\"@오가상\",\"personID\":\"11a25bfa-11a2-41a2-8a25-11a25bfa11a2\"}],\"requesterID\":\"\",\"requesterName\":\"\",\"size\":\"L\",\"startDate\":\"2026-12-04\",\"status\":\"completed\",\"taskID\":\"935170bb-9351-4351-8517-935170bb9351\",\"type\":\"마케팅\",\"weekCode\":\"\"}",
+   "{\"business\":\"베타랩\",\"canDelete\":true,\"canUpdate\":true,\"content\":\"보고서 양식 통일\",\"createdAt\":\"2026-11-20T01:02:03.123456+00:00\",\"endDate\":\"2026-12-22\",\"opportunityID\":\"\",\"organizationID\":\"\",\"ownerID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"ownerName\":\"이샘플\",\"parentTaskID\":\"\",\"participantIDs\":[\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\"],\"participantNames\":[\"이샘플\",\"박예시\"],\"participantPresentations\":[{\"displayName\":\"이샘플\",\"email\":\"sample@example.com\",\"mention\":\"@이샘플\",\"personID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\"},{\"displayName\":\"박예시\",\"email\":\"park@example.com\",\"mention\":\"@박예시\",\"personID\":\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\"}],\"requesterID\":\"\",\"requesterName\":\"\",\"size\":\"S\",\"startDate\":\"\",\"status\":\"planned\",\"taskID\":\"3188ea6c-3188-4188-888e-3188ea6c3188\",\"type\":\"기능\",\"weekCode\":\"\"}",
+   "{\"business\":\"알파사업\",\"canDelete\":true,\"canUpdate\":true,\"content\":\"앱 알림 설정 화면 수정\",\"createdAt\":\"2026-11-20T01:02:03.123456+00:00\",\"endDate\":\"2026-12-23\",\"opportunityID\":\"\",\"organizationID\":\"\",\"ownerID\":\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\",\"ownerName\":\"박예시\",\"parentTaskID\":\"\",\"participantIDs\":[\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\"],\"participantNames\":[\"박예시\"],\"participantPresentations\":[{\"displayName\":\"박예시\",\"email\":\"park@example.com\",\"mention\":\"@박예시\",\"personID\":\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\"}],\"requesterID\":\"\",\"requesterName\":\"\",\"size\":\"M\",\"startDate\":\"2026-12-06\",\"status\":\"in_progress\",\"taskID\":\"cfc0641d-cfc0-4fc0-8c06-cfc0641dcfc0\",\"type\":\"개선\",\"weekCode\":\"\"}",
+   "{\"business\":\"알파사업\",\"canDelete\":true,\"canUpdate\":true,\"content\":\"파트너사 계약서 검토\",\"createdAt\":\"2026-11-20T01:02:03.123456+00:00\",\"endDate\":\"2026-12-24\",\"opportunityID\":\"\",\"organizationID\":\"\",\"ownerID\":\"daa66d13-daa6-4aa6-8a66-daa66d13daa6\",\"ownerName\":\"최견본\",\"parentTaskID\":\"\",\"participantIDs\":[\"daa66d13-daa6-4aa6-8a66-daa66d13daa6\"],\"participantNames\":[\"최견본\"],\"participantPresentations\":[{\"displayName\":\"최견본\",\"email\":\"choi@example.com\",\"mention\":\"@최견본\",\"personID\":\"daa66d13-daa6-4aa6-8a66-daa66d13daa6\"}],\"requesterID\":\"\",\"requesterName\":\"\",\"size\":\"L\",\"startDate\":\"\",\"status\":\"completed\",\"taskID\":\"6df7ddce-6df7-4df7-8f7d-6df7ddce6df7\",\"type\":\"수정\",\"weekCode\":\"\"}",
+   "{\"business\":\"알파사업\",\"canDelete\":true,\"canUpdate\":true,\"content\":\"월간 뉴스레터 발송\",\"createdAt\":\"2026-11-20T01:02:03.123456+00:00\",\"endDate\":\"2026-12-25\",\"opportunityID\":\"\",\"organizationID\":\"\",\"ownerID\":\"d5336898-d533-4533-8336-d5336898d533\",\"ownerName\":\"정예제\",\"parentTaskID\":\"\",\"participantIDs\":[\"d5336898-d533-4533-8336-d5336898d533\",\"736ae249-736a-436a-86ae-736ae249736a\"],\"participantNames\":[\"정예제\",\"한모의\"],\"participantPresentations\":[{\"displayName\":\"정예제\",\"email\":\"user24@example.com\",\"mention\":\"@정예제\",\"personID\":\"d5336898-d533-4533-8336-d5336898d533\"},{\"displayName\":\"한모의\",\"email\":\"user25@example.com\",\"mention\":\"@한모의\",\"personID\":\"736ae249-736a-436a-86ae-736ae249736a\"}],\"requesterID\":\"\",\"requesterName\":\"\",\"size\":\"S\",\"startDate\":\"2026-12-08\",\"status\":\"planned\",\"taskID\":\"0c2f577f-0c2f-4c2f-82f5-0c2f577f0c2f\",\"type\":\"기획\",\"weekCode\":\"\"}",
+   "{\"business\":\"베타랩\",\"canDelete\":true,\"canUpdate\":true,\"content\":\"가격 페이지 A/B 테스트 설계\",\"createdAt\":\"2026-11-20T01:02:03.123456+00:00\",\"endDate\":\"2026-12-26\",\"opportunityID\":\"\",\"organizationID\":\"\",\"ownerID\":\"736ae249-736a-436a-86ae-736ae249736a\",\"ownerName\":\"한모의\",\"parentTaskID\":\"\",\"participantIDs\":[\"736ae249-736a-436a-86ae-736ae249736a\"],\"participantNames\":[\"한모의\"],\"participantPresentations\":[{\"displayName\":\"한모의\",\"email\":\"user25@example.com\",\"mention\":\"@한모의\",\"personID\":\"736ae249-736a-436a-86ae-736ae249736a\"}],\"requesterID\":\"\",\"requesterName\":\"\",\"size\":\"M\",\"startDate\":\"\",\"status\":\"in_progress\",\"taskID\":\"aa66d130-aa66-4a66-866d-aa66d130aa66\",\"type\":\"디자인\",\"weekCode\":\"\"}",
+   "{\"business\":\"알파사업\",\"canDelete\":true,\"canUpdate\":true,\"content\":\"회원 탈퇴 흐름 정리\",\"createdAt\":\"2026-11-20T01:02:03.123456+00:00\",\"endDate\":\"2026-12-27\",\"opportunityID\":\"\",\"organizationID\":\"\",\"ownerID\":\"11a25bfa-11a2-41a2-8a25-11a25bfa11a2\",\"ownerName\":\"오가상\",\"parentTaskID\":\"\",\"participantIDs\":[\"11a25bfa-11a2-41a2-8a25-11a25bfa11a2\"],\"participantNames\":[\"오가상\"],\"participantPresentations\":[{\"displayName\":\"오가상\",\"email\":\"user26@example.com\",\"mention\":\"@오가상\",\"personID\":\"11a25bfa-11a2-41a2-8a25-11a25bfa11a2\"}],\"requesterID\":\"\",\"requesterName\":\"\",\"size\":\"L\",\"startDate\":\"2026-12-02\",\"status\":\"completed\",\"taskID\":\"489e4ae1-489e-489e-89e4-489e4ae1489e\",\"type\":\"마케팅\",\"weekCode\":\"\"}",
+   "{\"business\":\"알파사업\",\"canDelete\":true,\"canUpdate\":true,\"content\":\"세금계산서 발행 자동화\",\"createdAt\":\"2026-11-20T01:02:03.123456+00:00\",\"endDate\":\"2026-12-10\",\"opportunityID\":\"\",\"organizationID\":\"\",\"ownerID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"ownerName\":\"이샘플\",\"parentTaskID\":\"\",\"participantIDs\":[\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\"],\"participantNames\":[\"이샘플\",\"박예시\"],\"participantPresentations\":[{\"displayName\":\"이샘플\",\"email\":\"sample@example.com\",\"mention\":\"@이샘플\",\"personID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\"},{\"displayName\":\"박예시\",\"email\":\"park@example.com\",\"mention\":\"@박예시\",\"personID\":\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\"}],\"requesterID\":\"\",\"requesterName\":\"\",\"size\":\"S\",\"startDate\":\"\",\"status\":\"planned\",\"taskID\":\"e6d5c492-e6d5-46d5-8d5c-e6d5c492e6d5\",\"type\":\"기능\",\"weekCode\":\"\"}",
+   "{\"business\":\"알파사업\",\"canDelete\":true,\"canUpdate\":true,\"content\":\"디자인 시스템 버튼 정리\",\"createdAt\":\"2026-11-20T01:02:03.123456+00:00\",\"endDate\":\"2026-12-11\",\"opportunityID\":\"\",\"organizationID\":\"\",\"ownerID\":\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\",\"ownerName\":\"박예시\",\"parentTaskID\":\"\",\"participantIDs\":[\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\"],\"participantNames\":[\"박예시\"],\"participantPresentations\":[{\"displayName\":\"박예시\",\"email\":\"park@example.com\",\"mention\":\"@박예시\",\"personID\":\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\"}],\"requesterID\":\"\",\"requesterName\":\"\",\"size\":\"M\",\"startDate\":\"2026-12-04\",\"status\":\"in_progress\",\"taskID\":\"850d3e43-850d-450d-80d3-850d3e43850d\",\"type\":\"개선\",\"weekCode\":\"\"}",
+   "{\"color\":\"#216fe4\",\"name\":\"알파사업\"}",
+   "{\"color\":\"#a16207\",\"name\":\"베타랩\"}",
+   "{\"color\":\"#475569\",\"name\":\"감마스토어\"}",
+   "{\"name\":\"기능\"}",
+   "{\"name\":\"개선\"}",
+   "{\"name\":\"변경\"}",
+   "{\"name\":\"수정\"}",
+   "{\"name\":\"기획\"}",
+   "{\"name\":\"디자인\"}",
+   "{\"name\":\"마케팅\"}"
+  ],
+  "attendance": [
+   "{\"date\":\"2026-12-03\",\"eventID\":\"2e2ac0ea-2e2a-4e2a-82ac-2e2ac0ea2e2a\",\"kind\":\"clock_in\",\"location\":\"재택\",\"occurredAt\":\"2026-12-03T00:00:00.000Z\",\"originalDate\":null,\"originalOccurredAt\":null,\"originalTime\":null,\"person\":\"박예시\",\"personID\":\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\",\"reason\":null,\"time\":\"10:01:02\",\"wasCorrected\":false}",
+   "{\"date\":\"2026-12-03\",\"eventID\":\"f1bbcd88-f1bb-41bb-8bbc-f1bbcd88f1bb\",\"kind\":\"clock_in\",\"location\":\"사무실\",\"occurredAt\":\"2026-12-03T00:00:00.000Z\",\"originalDate\":null,\"originalOccurredAt\":null,\"originalTime\":null,\"person\":\"이샘플\",\"personID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"reason\":null,\"time\":\"08:42:10\",\"wasCorrected\":false}",
+   "{\"date\":\"2026-12-03\",\"eventID\":\"8ff34739-8ff3-4ff3-8f34-8ff347398ff3\",\"kind\":\"clock_out\",\"location\":\"사무실\",\"occurredAt\":\"2026-12-03T00:00:00.000Z\",\"originalDate\":null,\"originalOccurredAt\":null,\"originalTime\":null,\"person\":\"이샘플\",\"personID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"reason\":null,\"time\":\"19:05:44\",\"wasCorrected\":false}",
+   "{\"date\":\"2026-12-02\",\"eventID\":\"2344b7f4-2344-4344-844b-2344b7f42344\",\"kind\":\"clock_in\",\"location\":\"사무실\",\"occurredAt\":\"2026-12-02T00:00:00.000Z\",\"originalDate\":null,\"originalOccurredAt\":null,\"originalTime\":null,\"person\":\"이샘플\",\"personID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"reason\":null,\"time\":\"08:10:00\",\"wasCorrected\":false}",
+   "{\"date\":\"2026-12-02\",\"eventID\":\"c17c31a5-c17c-417c-87c3-c17c31a5c17c\",\"kind\":\"clock_out\",\"location\":\"사무실\",\"occurredAt\":\"2026-12-02T00:00:00.000Z\",\"originalDate\":null,\"originalOccurredAt\":null,\"originalTime\":null,\"person\":\"이샘플\",\"personID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"reason\":null,\"time\":\"18:05:00\",\"wasCorrected\":false}",
+   "{\"date\":\"2026-12-04\",\"eventID\":\"9c229eb8-9c22-4c22-8229-9c229eb89c22\",\"kind\":\"clock_in\",\"location\":\"사무실\",\"occurredAt\":\"2026-12-04T00:00:00.000Z\",\"originalDate\":null,\"originalOccurredAt\":null,\"originalTime\":null,\"person\":\"이샘플\",\"personID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"reason\":null,\"time\":\"08:10:00\",\"wasCorrected\":false}",
+   "{\"date\":\"2026-12-04\",\"eventID\":\"3a5a1869-3a5a-4a5a-85a1-3a5a18693a5a\",\"kind\":\"clock_out\",\"location\":\"사무실\",\"occurredAt\":\"2026-12-04T00:00:00.000Z\",\"originalDate\":null,\"originalOccurredAt\":null,\"originalTime\":null,\"person\":\"이샘플\",\"personID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"reason\":null,\"time\":\"18:05:00\",\"wasCorrected\":false}",
+   "{\"date\":\"2026-12-02\",\"eventID\":\"d891921a-d891-4891-8919-d891921ad891\",\"kind\":\"clock_in\",\"location\":\"재택\",\"occurredAt\":\"2026-12-02T00:00:00.000Z\",\"originalDate\":null,\"originalOccurredAt\":null,\"originalTime\":null,\"person\":\"박예시\",\"personID\":\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\",\"reason\":null,\"time\":\"09:17:00\",\"wasCorrected\":false}",
+   "{\"date\":\"2026-12-02\",\"eventID\":\"76c90bcb-76c9-46c9-8c90-76c90bcb76c9\",\"kind\":\"clock_out\",\"location\":\"재택\",\"occurredAt\":\"2026-12-02T00:00:00.000Z\",\"originalDate\":null,\"originalOccurredAt\":null,\"originalTime\":null,\"person\":\"박예시\",\"personID\":\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\",\"reason\":null,\"time\":\"19:11:00\",\"wasCorrected\":false}",
+   "{\"date\":\"2026-12-04\",\"eventID\":\"516f78de-516f-416f-86f7-516f78de516f\",\"kind\":\"clock_in\",\"location\":\"재택\",\"occurredAt\":\"2026-12-04T00:00:00.000Z\",\"originalDate\":null,\"originalOccurredAt\":null,\"originalTime\":null,\"person\":\"박예시\",\"personID\":\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\",\"reason\":null,\"time\":\"09:17:00\",\"wasCorrected\":false}",
+   "{\"date\":\"2026-12-04\",\"eventID\":\"efa6f28f-efa6-4fa6-8a6f-efa6f28fefa6\",\"kind\":\"clock_out\",\"location\":\"재택\",\"occurredAt\":\"2026-12-04T00:00:00.000Z\",\"originalDate\":null,\"originalOccurredAt\":null,\"originalTime\":null,\"person\":\"박예시\",\"personID\":\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\",\"reason\":null,\"time\":\"19:11:00\",\"wasCorrected\":false}",
+   "{\"date\":\"2026-12-02\",\"eventID\":\"8dde6c40-8dde-4dde-8de6-8dde6c408dde\",\"kind\":\"clock_in\",\"location\":\"사무실\",\"occurredAt\":\"2026-12-02T00:00:00.000Z\",\"originalDate\":null,\"originalOccurredAt\":null,\"originalTime\":null,\"person\":\"최견본\",\"personID\":\"daa66d13-daa6-4aa6-8a66-daa66d13daa6\",\"reason\":null,\"time\":\"08:24:00\",\"wasCorrected\":false}",
+   "{\"date\":\"2026-12-02\",\"eventID\":\"2c15e5f1-2c15-4c15-815e-2c15e5f12c15\",\"kind\":\"clock_out\",\"location\":\"사무실\",\"occurredAt\":\"2026-12-02T00:00:00.000Z\",\"originalDate\":null,\"originalOccurredAt\":null,\"originalTime\":null,\"person\":\"최견본\",\"personID\":\"daa66d13-daa6-4aa6-8a66-daa66d13daa6\",\"reason\":null,\"time\":\"18:17:00\",\"wasCorrected\":false}",
+   "{\"date\":\"2026-12-03\",\"eventID\":\"ca4d5fa2-ca4d-4a4d-84d5-ca4d5fa2ca4d\",\"kind\":\"clock_in\",\"location\":\"사무실\",\"occurredAt\":\"2026-12-03T00:00:00.000Z\",\"originalDate\":null,\"originalOccurredAt\":null,\"originalTime\":null,\"person\":\"최견본\",\"personID\":\"daa66d13-daa6-4aa6-8a66-daa66d13daa6\",\"reason\":null,\"time\":\"08:24:00\",\"wasCorrected\":false}",
+   "{\"date\":\"2026-12-03\",\"eventID\":\"6884d953-6884-4884-884d-6884d9536884\",\"kind\":\"clock_out\",\"location\":\"사무실\",\"occurredAt\":\"2026-12-03T00:00:00.000Z\",\"originalDate\":null,\"originalOccurredAt\":null,\"originalTime\":null,\"person\":\"최견본\",\"personID\":\"daa66d13-daa6-4aa6-8a66-daa66d13daa6\",\"reason\":null,\"time\":\"18:17:00\",\"wasCorrected\":false}",
+   "{\"date\":\"2026-12-04\",\"eventID\":\"06bc5304-06bc-46bc-8bc5-06bc530406bc\",\"kind\":\"clock_in\",\"location\":\"사무실\",\"occurredAt\":\"2026-12-04T00:00:00.000Z\",\"originalDate\":null,\"originalOccurredAt\":null,\"originalTime\":null,\"person\":\"최견본\",\"personID\":\"daa66d13-daa6-4aa6-8a66-daa66d13daa6\",\"reason\":null,\"time\":\"08:24:00\",\"wasCorrected\":false}",
+   "{\"date\":\"2026-12-04\",\"eventID\":\"a4f3ccb5-a4f3-44f3-8f3c-a4f3ccb5a4f3\",\"kind\":\"clock_out\",\"location\":\"사무실\",\"occurredAt\":\"2026-12-04T00:00:00.000Z\",\"originalDate\":null,\"originalOccurredAt\":null,\"originalTime\":null,\"person\":\"최견본\",\"personID\":\"daa66d13-daa6-4aa6-8a66-daa66d13daa6\",\"reason\":null,\"time\":\"18:17:00\",\"wasCorrected\":false}",
+   "{\"date\":\"2026-12-02\",\"eventID\":\"432b4666-432b-432b-82b4-432b4666432b\",\"kind\":\"clock_in\",\"location\":\"사무실\",\"occurredAt\":\"2026-12-02T00:00:00.000Z\",\"originalDate\":null,\"originalOccurredAt\":null,\"originalTime\":null,\"person\":\"정예제\",\"personID\":\"d5336898-d533-4533-8336-d5336898d533\",\"reason\":null,\"time\":\"09:31:00\",\"wasCorrected\":false}",
+   "{\"date\":\"2026-12-02\",\"eventID\":\"e162c017-e162-4162-862c-e162c017e162\",\"kind\":\"clock_out\",\"location\":\"사무실\",\"occurredAt\":\"2026-12-02T00:00:00.000Z\",\"originalDate\":null,\"originalOccurredAt\":null,\"originalTime\":null,\"person\":\"정예제\",\"personID\":\"d5336898-d533-4533-8336-d5336898d533\",\"reason\":null,\"time\":\"19:23:00\",\"wasCorrected\":false}",
+   "{\"date\":\"2026-12-03\",\"eventID\":\"7f9a39c8-7f9a-4f9a-89a3-7f9a39c87f9a\",\"kind\":\"clock_in\",\"location\":\"사무실\",\"occurredAt\":\"2026-12-03T00:00:00.000Z\",\"originalDate\":null,\"originalOccurredAt\":null,\"originalTime\":null,\"person\":\"정예제\",\"personID\":\"d5336898-d533-4533-8336-d5336898d533\",\"reason\":null,\"time\":\"09:31:00\",\"wasCorrected\":false}",
+   "{\"date\":\"2026-12-03\",\"eventID\":\"1dd1b379-1dd1-4dd1-8d1b-1dd1b3791dd1\",\"kind\":\"clock_out\",\"location\":\"사무실\",\"occurredAt\":\"2026-12-03T00:00:00.000Z\",\"originalDate\":null,\"originalOccurredAt\":null,\"originalTime\":null,\"person\":\"정예제\",\"personID\":\"d5336898-d533-4533-8336-d5336898d533\",\"reason\":null,\"time\":\"19:23:00\",\"wasCorrected\":false}",
+   "{\"date\":\"2026-12-04\",\"eventID\":\"bc092d2a-bc09-4c09-8092-bc092d2abc09\",\"kind\":\"clock_in\",\"location\":\"사무실\",\"occurredAt\":\"2026-12-04T00:00:00.000Z\",\"originalDate\":null,\"originalOccurredAt\":null,\"originalTime\":null,\"person\":\"정예제\",\"personID\":\"d5336898-d533-4533-8336-d5336898d533\",\"reason\":null,\"time\":\"09:31:00\",\"wasCorrected\":false}",
+   "{\"date\":\"2026-12-04\",\"eventID\":\"5a40a6db-5a40-4a40-840a-5a40a6db5a40\",\"kind\":\"clock_out\",\"location\":\"사무실\",\"occurredAt\":\"2026-12-04T00:00:00.000Z\",\"originalDate\":null,\"originalOccurredAt\":null,\"originalTime\":null,\"person\":\"정예제\",\"personID\":\"d5336898-d533-4533-8336-d5336898d533\",\"reason\":null,\"time\":\"19:23:00\",\"wasCorrected\":false}",
+   "{\"date\":\"2026-12-02\",\"eventID\":\"f878208c-f878-4878-8782-f878208cf878\",\"kind\":\"clock_in\",\"location\":\"재택\",\"occurredAt\":\"2026-12-02T00:00:00.000Z\",\"originalDate\":null,\"originalOccurredAt\":null,\"originalTime\":null,\"person\":\"한모의\",\"personID\":\"736ae249-736a-436a-86ae-736ae249736a\",\"reason\":null,\"time\":\"08:38:00\",\"wasCorrected\":false}",
+   "{\"date\":\"2026-12-02\",\"eventID\":\"96af9a3d-96af-46af-8af9-96af9a3d96af\",\"kind\":\"clock_out\",\"location\":\"재택\",\"occurredAt\":\"2026-12-02T00:00:00.000Z\",\"originalDate\":null,\"originalOccurredAt\":null,\"originalTime\":null,\"person\":\"한모의\",\"personID\":\"736ae249-736a-436a-86ae-736ae249736a\",\"reason\":null,\"time\":\"18:29:00\",\"wasCorrected\":false}",
+   "{\"date\":\"2026-12-03\",\"eventID\":\"34e713ee-34e7-44e7-8e71-34e713ee34e7\",\"kind\":\"clock_in\",\"location\":\"재택\",\"occurredAt\":\"2026-12-03T00:00:00.000Z\",\"originalDate\":null,\"originalOccurredAt\":null,\"originalTime\":null,\"person\":\"한모의\",\"personID\":\"736ae249-736a-436a-86ae-736ae249736a\",\"reason\":null,\"time\":\"08:38:00\",\"wasCorrected\":false}",
+   "{\"date\":\"2026-12-03\",\"eventID\":\"d31e8d9f-d31e-431e-81e8-d31e8d9fd31e\",\"kind\":\"clock_out\",\"location\":\"재택\",\"occurredAt\":\"2026-12-03T00:00:00.000Z\",\"originalDate\":null,\"originalOccurredAt\":null,\"originalTime\":null,\"person\":\"한모의\",\"personID\":\"736ae249-736a-436a-86ae-736ae249736a\",\"reason\":null,\"time\":\"18:29:00\",\"wasCorrected\":false}",
+   "{\"date\":\"2026-12-04\",\"eventID\":\"71560750-7156-4156-8560-715607507156\",\"kind\":\"clock_in\",\"location\":\"재택\",\"occurredAt\":\"2026-12-04T00:00:00.000Z\",\"originalDate\":null,\"originalOccurredAt\":null,\"originalTime\":null,\"person\":\"한모의\",\"personID\":\"736ae249-736a-436a-86ae-736ae249736a\",\"reason\":null,\"time\":\"08:38:00\",\"wasCorrected\":false}",
+   "{\"date\":\"2026-12-04\",\"eventID\":\"0f8d8101-0f8d-4f8d-88d8-0f8d81010f8d\",\"kind\":\"clock_out\",\"location\":\"재택\",\"occurredAt\":\"2026-12-04T00:00:00.000Z\",\"originalDate\":null,\"originalOccurredAt\":null,\"originalTime\":null,\"person\":\"한모의\",\"personID\":\"736ae249-736a-436a-86ae-736ae249736a\",\"reason\":null,\"time\":\"18:29:00\",\"wasCorrected\":false}",
+   "{\"date\":\"2026-12-02\",\"eventID\":\"adc4fab2-adc4-4dc4-8c4f-adc4fab2adc4\",\"kind\":\"clock_in\",\"location\":\"사무실\",\"occurredAt\":\"2026-12-02T00:00:00.000Z\",\"originalDate\":null,\"originalOccurredAt\":null,\"originalTime\":null,\"person\":\"오가상\",\"personID\":\"11a25bfa-11a2-41a2-8a25-11a25bfa11a2\",\"reason\":null,\"time\":\"09:45:00\",\"wasCorrected\":false}",
+   "{\"date\":\"2026-12-02\",\"eventID\":\"4bfc7463-4bfc-4bfc-8fc7-4bfc74634bfc\",\"kind\":\"clock_out\",\"location\":\"사무실\",\"occurredAt\":\"2026-12-02T00:00:00.000Z\",\"originalDate\":null,\"originalOccurredAt\":null,\"originalTime\":null,\"person\":\"오가상\",\"personID\":\"11a25bfa-11a2-41a2-8a25-11a25bfa11a2\",\"reason\":null,\"time\":\"19:35:00\",\"wasCorrected\":false}",
+   "{\"date\":\"2026-12-03\",\"eventID\":\"ea33ee14-ea33-4a33-833e-ea33ee14ea33\",\"kind\":\"clock_in\",\"location\":\"사무실\",\"occurredAt\":\"2026-12-03T00:00:00.000Z\",\"originalDate\":null,\"originalOccurredAt\":null,\"originalTime\":null,\"person\":\"오가상\",\"personID\":\"11a25bfa-11a2-41a2-8a25-11a25bfa11a2\",\"reason\":null,\"time\":\"09:45:00\",\"wasCorrected\":false}",
+   "{\"date\":\"2026-12-03\",\"eventID\":\"886b67c5-886b-486b-86b6-886b67c5886b\",\"kind\":\"clock_out\",\"location\":\"사무실\",\"occurredAt\":\"2026-12-03T00:00:00.000Z\",\"originalDate\":null,\"originalOccurredAt\":null,\"originalTime\":null,\"person\":\"오가상\",\"personID\":\"11a25bfa-11a2-41a2-8a25-11a25bfa11a2\",\"reason\":null,\"time\":\"19:35:00\",\"wasCorrected\":false}",
+   "{\"date\":\"2026-12-04\",\"eventID\":\"26a2e176-26a2-46a2-8a2e-26a2e17626a2\",\"kind\":\"clock_in\",\"location\":\"사무실\",\"occurredAt\":\"2026-12-04T00:00:00.000Z\",\"originalDate\":null,\"originalOccurredAt\":null,\"originalTime\":null,\"person\":\"오가상\",\"personID\":\"11a25bfa-11a2-41a2-8a25-11a25bfa11a2\",\"reason\":null,\"time\":\"09:45:00\",\"wasCorrected\":false}",
+   "{\"date\":\"2026-12-04\",\"eventID\":\"c4da5b27-c4da-44da-8da5-c4da5b27c4da\",\"kind\":\"clock_out\",\"location\":\"사무실\",\"occurredAt\":\"2026-12-04T00:00:00.000Z\",\"originalDate\":null,\"originalOccurredAt\":null,\"originalTime\":null,\"person\":\"오가상\",\"personID\":\"11a25bfa-11a2-41a2-8a25-11a25bfa11a2\",\"reason\":null,\"time\":\"19:35:00\",\"wasCorrected\":false}"
+  ],
+  "person": [
+   "{\"email\":\"sample@example.com\",\"employmentStatus\":\"active\",\"handle\":\"@이샘플\",\"isAdmin\":false,\"kind\":\"member\",\"mention\":\"@이샘플\",\"name\":\"이샘플\",\"personID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\"}",
+   "{\"email\":\"park@example.com\",\"employmentStatus\":\"departed\",\"handle\":\"@박예시\",\"isAdmin\":false,\"kind\":\"member\",\"mention\":\"@박예시\",\"name\":\"박예시\",\"personID\":\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\"}",
+   "{\"email\":\"choi@example.com\",\"employmentStatus\":\"active\",\"handle\":\"@최견본\",\"isAdmin\":true,\"kind\":\"member\",\"mention\":\"@최견본\",\"name\":\"최견본\",\"personID\":\"daa66d13-daa6-4aa6-8a66-daa66d13daa6\"}",
+   "{\"email\":\"user24@example.com\",\"employmentStatus\":\"active\",\"handle\":\"@정예제\",\"isAdmin\":false,\"kind\":\"member\",\"mention\":\"@정예제\",\"name\":\"정예제\",\"personID\":\"d5336898-d533-4533-8336-d5336898d533\"}",
+   "{\"email\":\"user25@example.com\",\"employmentStatus\":\"active\",\"handle\":\"@한모의\",\"isAdmin\":false,\"kind\":\"member\",\"mention\":\"@한모의\",\"name\":\"한모의\",\"personID\":\"736ae249-736a-436a-86ae-736ae249736a\"}",
+   "{\"email\":\"user26@example.com\",\"employmentStatus\":\"active\",\"handle\":\"@오가상\",\"isAdmin\":true,\"kind\":\"member\",\"mention\":\"@오가상\",\"name\":\"오가상\",\"personID\":\"11a25bfa-11a2-41a2-8a25-11a25bfa11a2\"}",
+   "{\"email\":\"user27@example.com\",\"employmentStatus\":\"active\",\"handle\":\"@윤표본\",\"isAdmin\":false,\"kind\":\"member\",\"mention\":\"@윤표본\",\"name\":\"윤표본\",\"personID\":\"afd9d5ab-afd9-4fd9-8d9d-afd9d5abafd9\"}",
+   "{\"email\":\"user28@example.com\",\"employmentStatus\":\"departed\",\"handle\":\"@강시험\",\"isAdmin\":false,\"kind\":\"member\",\"mention\":\"@강시험\",\"name\":\"강시험\",\"personID\":\"4e114f5c-4e11-4e11-8114-4e114f5c4e11\"}",
+   "{\"email\":\"user29@example.com\",\"employmentStatus\":\"active\",\"handle\":\"@서모형\",\"isAdmin\":false,\"kind\":\"member\",\"mention\":\"@서모형\",\"name\":\"서모형\",\"personID\":\"ec48c90d-ec48-4c48-848c-ec48c90dec48\"}",
+   "{\"email\":\"user30@example.com\",\"employmentStatus\":\"on_leave\",\"handle\":\"@임가명\",\"isAdmin\":false,\"kind\":\"member\",\"mention\":\"@임가명\",\"name\":\"임가명\",\"personID\":\"8a8042be-8a80-4a80-8804-8a8042be8a80\"}",
+   "{\"email\":\"user31@example.com\",\"employmentStatus\":\"active\",\"handle\":\"@조샘플\",\"isAdmin\":false,\"kind\":\"member\",\"mention\":\"@조샘플\",\"name\":\"조샘플\",\"personID\":\"28b7bc6f-28b7-48b7-8b7b-28b7bc6f28b7\"}"
+  ],
+  "opportunity": [
+   "{\"amount\":{\"amount\":3000000,\"currency\":\"KRW\"},\"business\":\"베타랩\",\"contactID\":\"\",\"description\":\"\",\"expectedCloseAt\":\"\",\"expectedCloseTimeZone\":\"\",\"fundingRecordID\":\"\",\"importance\":\"medium\",\"lostReason\":\"\",\"opportunityID\":\"a708a7ae-a708-4708-808a-a708a7aea708\",\"organizationID\":\"4540215f-4540-4540-8402-4540215f4540\",\"ownerPersonID\":\"\",\"pipeline\":\"e3779b10-e377-4377-8779-e3779b10e377\",\"settledAmount\":null,\"stage\":\"lead\",\"stageChangedAt\":\"2026-11-28T09:00:00+00:00\",\"stagePosition\":0,\"title\":\"누리병원 도입 상담\"}",
+   "{\"amount\":{\"amount\":12000000,\"currency\":\"KRW\"},\"business\":\"베타랩\",\"contactID\":\"\",\"description\":\"\",\"expectedCloseAt\":\"2026-12-20T00:00:00+09:00\",\"expectedCloseTimeZone\":\"Asia/Seoul\",\"fundingRecordID\":\"\",\"importance\":\"medium\",\"lostReason\":\"\",\"opportunityID\":\"cc623a9b-cc62-4c62-8623-cc623a9bcc62\",\"organizationID\":\"6a99b44c-6a99-4a99-899b-6a99b44c6a99\",\"ownerPersonID\":\"\",\"pipeline\":\"08d12dfd-08d1-48d1-8d12-08d12dfd08d1\",\"settledAmount\":null,\"stage\":\"proposal\",\"stageChangedAt\":\"2026-11-28T09:00:00+00:00\",\"stagePosition\":0,\"title\":\"한빛상사 연간 라이선스\"}",
+   "{\"amount\":{\"amount\":4500000,\"currency\":\"KRW\"},\"business\":\"베타랩\",\"contactID\":\"\",\"description\":\"\",\"expectedCloseAt\":\"\",\"expectedCloseTimeZone\":\"\",\"fundingRecordID\":\"\",\"importance\":\"medium\",\"lostReason\":\"\",\"opportunityID\":\"81af14c1-81af-41af-8af1-81af14c181af\",\"organizationID\":\"1fe68e72-1fe6-4fe6-8e68-1fe68e721fe6\",\"ownerPersonID\":\"\",\"pipeline\":\"be1e0823-be1e-4e1e-81e0-be1e0823be1e\",\"settledAmount\":null,\"stage\":\"won\",\"stageChangedAt\":\"2026-11-28T09:00:00+00:00\",\"stagePosition\":0,\"title\":\"다온학원 교육 패키지\"}",
+   "{\"amount\":{\"amount\":1500000,\"currency\":\"KRW\"},\"business\":\"베타랩\",\"contactID\":\"\",\"description\":\"\",\"expectedCloseAt\":\"\",\"expectedCloseTimeZone\":\"\",\"fundingRecordID\":\"\",\"importance\":\"medium\",\"lostReason\":\"\",\"opportunityID\":\"6311d4d8-6311-4311-811d-6311d4d86311\",\"organizationID\":\"01494e89-0149-4149-8494-01494e890149\",\"ownerPersonID\":\"\",\"pipeline\":\"9f80c83a-9f80-4f80-880c-9f80c83a9f80\",\"settledAmount\":null,\"stage\":\"lead\",\"stageChangedAt\":\"2026-11-28T09:00:00+00:00\",\"stagePosition\":0,\"title\":\"한빛상사 유지보수 연장\"}",
+   "{\"amount\":{\"amount\":3000000,\"currency\":\"KRW\"},\"business\":\"베타랩\",\"contactID\":\"\",\"description\":\"\",\"expectedCloseAt\":\"2026-12-13T00:00:00+09:00\",\"expectedCloseTimeZone\":\"Asia/Seoul\",\"fundingRecordID\":\"\",\"importance\":\"medium\",\"lostReason\":\"\",\"opportunityID\":\"3db841eb-3db8-4db8-8b84-3db841eb3db8\",\"organizationID\":\"dbefbb9c-dbef-4bef-8efb-dbefbb9cdbef\",\"ownerPersonID\":\"\",\"pipeline\":\"7a27354d-7a27-4a27-8273-7a27354d7a27\",\"settledAmount\":null,\"stage\":\"review\",\"stageChangedAt\":\"2026-11-28T09:00:00+00:00\",\"stagePosition\":0,\"title\":\"누리병원 예약 시스템 견적\"}",
+   "{\"amount\":{\"amount\":4500000,\"currency\":\"KRW\"},\"business\":\"베타랩\",\"contactID\":\"\",\"description\":\"\",\"expectedCloseAt\":\"\",\"expectedCloseTimeZone\":\"\",\"fundingRecordID\":\"\",\"importance\":\"medium\",\"lostReason\":\"\",\"opportunityID\":\"185eaefe-185e-485e-85ea-185eaefe185e\",\"organizationID\":\"b69628af-b696-4696-8962-b69628afb696\",\"ownerPersonID\":\"\",\"pipeline\":\"54cda260-54cd-44cd-8cda-54cda26054cd\",\"settledAmount\":null,\"stage\":\"proposal\",\"stageChangedAt\":\"2026-11-28T09:00:00+00:00\",\"stagePosition\":0,\"title\":\"다온학원 겨울 특강 패키지\"}",
+   "{\"amount\":{\"amount\":6000000,\"currency\":\"KRW\"},\"business\":\"베타랩\",\"contactID\":\"\",\"description\":\"\",\"expectedCloseAt\":\"2026-12-15T00:00:00+09:00\",\"expectedCloseTimeZone\":\"Asia/Seoul\",\"fundingRecordID\":\"\",\"importance\":\"medium\",\"lostReason\":\"\",\"opportunityID\":\"f3051c11-f305-4305-8051-f3051c11f305\",\"organizationID\":\"913c95c2-913c-413c-83c9-913c95c2913c\",\"ownerPersonID\":\"\",\"pipeline\":\"2f740f73-2f74-4f74-8740-2f740f732f74\",\"settledAmount\":null,\"stage\":\"won\",\"stageChangedAt\":\"2026-11-28T09:00:00+00:00\",\"stagePosition\":0,\"title\":\"새봄식품 납품 관리 도입\"}",
+   "{\"amount\":{\"amount\":7500000,\"currency\":\"KRW\"},\"business\":\"베타랩\",\"contactID\":\"\",\"description\":\"\",\"expectedCloseAt\":\"\",\"expectedCloseTimeZone\":\"\",\"fundingRecordID\":\"\",\"importance\":\"medium\",\"lostReason\":\"\",\"opportunityID\":\"cdab8924-cdab-4dab-8ab8-cdab8924cdab\",\"organizationID\":\"6be302d5-6be3-4be3-8e30-6be302d56be3\",\"ownerPersonID\":\"\",\"pipeline\":\"0a1a7c86-0a1a-4a1a-81a7-0a1a7c860a1a\",\"settledAmount\":null,\"stage\":\"lost\",\"stageChangedAt\":\"2026-11-28T09:00:00+00:00\",\"stagePosition\":0,\"title\":\"푸른약국 재고 연동\"}",
+   "{\"amount\":{\"amount\":9000000,\"currency\":\"KRW\"},\"business\":\"베타랩\",\"contactID\":\"\",\"description\":\"\",\"expectedCloseAt\":\"2026-12-17T00:00:00+09:00\",\"expectedCloseTimeZone\":\"Asia/Seoul\",\"fundingRecordID\":\"\",\"importance\":\"medium\",\"lostReason\":\"\",\"opportunityID\":\"a851f637-a851-4851-851f-a851f637a851\",\"organizationID\":\"46896fe8-4689-4689-8896-46896fe84689\",\"ownerPersonID\":\"\",\"pipeline\":\"e4c0e999-e4c0-44c0-8c0e-e4c0e999e4c0\",\"settledAmount\":null,\"stage\":\"lead\",\"stageChangedAt\":\"2026-11-28T09:00:00+00:00\",\"stagePosition\":0,\"title\":\"한빛상사 추가 사용자 라이선스\"}",
+   "{\"amount\":{\"amount\":10500000,\"currency\":\"KRW\"},\"business\":\"베타랩\",\"contactID\":\"\",\"description\":\"\",\"expectedCloseAt\":\"\",\"expectedCloseTimeZone\":\"\",\"fundingRecordID\":\"\",\"importance\":\"medium\",\"lostReason\":\"\",\"opportunityID\":\"82f8634a-82f8-42f8-8f86-82f8634a82f8\",\"organizationID\":\"212fdcfb-212f-412f-82fd-212fdcfb212f\",\"ownerPersonID\":\"\",\"pipeline\":\"bf6756ac-bf67-4f67-8675-bf6756acbf67\",\"settledAmount\":null,\"stage\":\"review\",\"stageChangedAt\":\"2026-11-28T09:00:00+00:00\",\"stagePosition\":0,\"title\":\"미래정밀 설비 점검 계약\"}",
+   "{\"amount\":{\"amount\":12000000,\"currency\":\"KRW\"},\"business\":\"베타랩\",\"contactID\":\"\",\"description\":\"\",\"expectedCloseAt\":\"2026-12-19T00:00:00+09:00\",\"expectedCloseTimeZone\":\"Asia/Seoul\",\"fundingRecordID\":\"\",\"importance\":\"medium\",\"lostReason\":\"\",\"opportunityID\":\"5d9ed05d-5d9e-4d9e-89ed-5d9ed05d5d9e\",\"organizationID\":\"fbd64a0e-fbd6-4bd6-8d64-fbd64a0efbd6\",\"ownerPersonID\":\"\",\"pipeline\":\"9a0dc3bf-9a0d-4a0d-80dc-9a0dc3bf9a0d\",\"settledAmount\":null,\"stage\":\"proposal\",\"stageChangedAt\":\"2026-11-28T09:00:00+00:00\",\"stagePosition\":0,\"title\":\"온누리마트 POS 연동\"}",
+   "{\"amount\":{\"amount\":13500000,\"currency\":\"KRW\"},\"business\":\"베타랩\",\"contactID\":\"\",\"description\":\"\",\"expectedCloseAt\":\"\",\"expectedCloseTimeZone\":\"\",\"fundingRecordID\":\"\",\"importance\":\"medium\",\"lostReason\":\"\",\"opportunityID\":\"38453d70-3845-4845-8453-38453d703845\",\"organizationID\":\"d67cb721-d67c-467c-87cb-d67cb721d67c\",\"ownerPersonID\":\"\",\"pipeline\":\"74b430d2-74b4-44b4-8b43-74b430d274b4\",\"settledAmount\":null,\"stage\":\"won\",\"stageChangedAt\":\"2026-11-28T09:00:00+00:00\",\"stagePosition\":0,\"title\":\"소담카페 멤버십 도입\"}",
+   "{\"amount\":{\"amount\":15000000,\"currency\":\"KRW\"},\"business\":\"베타랩\",\"contactID\":\"\",\"description\":\"\",\"expectedCloseAt\":\"2026-12-21T00:00:00+09:00\",\"expectedCloseTimeZone\":\"Asia/Seoul\",\"fundingRecordID\":\"\",\"importance\":\"medium\",\"lostReason\":\"\",\"opportunityID\":\"12ebaa83-12eb-42eb-8eba-12ebaa8312eb\",\"organizationID\":\"b1232434-b123-4123-8232-b1232434b123\",\"ownerPersonID\":\"\",\"pipeline\":\"4f5a9de5-4f5a-4f5a-85a9-4f5a9de54f5a\",\"settledAmount\":null,\"stage\":\"lost\",\"stageChangedAt\":\"2026-11-28T09:00:00+00:00\",\"stagePosition\":0,\"title\":\"다온학원 강사용 앱\"}"
+  ],
+  "activity": [
+   "{\"activityID\":\"98c47536-98c4-48c4-8c47-98c4753698c4\",\"business\":\"베타랩\",\"contactID\":\"\",\"content\":\"\",\"createdAt\":\"2026-11-25T01:00:00+00:00\",\"endsAt\":\"2026-12-10T10:30:00+09:00\",\"isEvent\":true,\"isWholeDay\":false,\"kind\":\"데모\",\"location\":\"\",\"notifyMinutesBefore\":null,\"occurredAt\":\"2026-12-10T10:30:00+09:00\",\"opportunityID\":\"\",\"organizationID\":\"36fbeee7-36fb-46fb-8fbe-36fbeee736fb\",\"ownerPersonID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"participantIDs\":[\"9e3779b1-9e37-4e37-8377-9e3779b19e37\"],\"requesterPersonID\":\"\",\"size\":\"S\",\"startsAt\":\"2026-12-10T10:30:00+09:00\",\"taskStatus\":\"planned\",\"title\":\"누리병원 데모\",\"updatedAt\":\"2026-11-25T01:00:00+00:00\"}",
+   "{\"activityID\":\"5c5581d4-5c55-4c55-8558-5c5581d45c55\",\"business\":\"베타랩\",\"contactID\":\"\",\"content\":\"\",\"createdAt\":\"2026-11-25T01:00:00+00:00\",\"endsAt\":\"2026-12-08T14:00:00+09:00\",\"isEvent\":true,\"isWholeDay\":false,\"kind\":\"미팅\",\"location\":\"한빛상사 본사\",\"notifyMinutesBefore\":null,\"occurredAt\":\"2026-12-08T14:00:00+09:00\",\"opportunityID\":\"\",\"organizationID\":\"fa8cfb85-fa8c-4a8c-88cf-fa8cfb85fa8c\",\"ownerPersonID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"participantIDs\":[\"9e3779b1-9e37-4e37-8377-9e3779b19e37\"],\"requesterPersonID\":\"\",\"size\":\"S\",\"startsAt\":\"2026-12-08T14:00:00+09:00\",\"taskStatus\":\"planned\",\"title\":\"한빛상사 계약 조건 미팅\",\"updatedAt\":\"2026-11-25T01:00:00+00:00\"}",
+   "{\"activityID\":\"ed921796-ed92-4d92-8921-ed921796ed92\",\"business\":\"베타랩\",\"contactID\":\"\",\"content\":\"\",\"createdAt\":\"2026-11-25T01:00:00+00:00\",\"endsAt\":\"2026-12-05T10:00:00+09:00\",\"isEvent\":true,\"isWholeDay\":false,\"kind\":\"미팅\",\"location\":\"\",\"notifyMinutesBefore\":null,\"occurredAt\":\"2026-12-05T10:00:00+09:00\",\"opportunityID\":\"\",\"organizationID\":\"8bc99147-8bc9-4bc9-8c99-8bc991478bc9\",\"ownerPersonID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"participantIDs\":[\"9e3779b1-9e37-4e37-8377-9e3779b19e37\"],\"requesterPersonID\":\"\",\"size\":\"S\",\"startsAt\":\"2026-12-05T10:00:00+09:00\",\"taskStatus\":\"planned\",\"title\":\"새봄식품 도입 미팅\",\"updatedAt\":\"2026-11-25T01:00:00+00:00\"}",
+   "{\"activityID\":\"2a010af8-2a01-4a01-8010-2a010af82a01\",\"business\":\"베타랩\",\"contactID\":\"\",\"content\":\"\",\"createdAt\":\"2026-11-25T01:00:00+00:00\",\"endsAt\":\"2026-12-06T11:30:00+09:00\",\"isEvent\":true,\"isWholeDay\":false,\"kind\":\"방문\",\"location\":\"고객사\",\"notifyMinutesBefore\":null,\"occurredAt\":\"2026-12-06T11:30:00+09:00\",\"opportunityID\":\"\",\"organizationID\":\"c83884a9-c838-4838-8388-c83884a9c838\",\"ownerPersonID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"participantIDs\":[\"9e3779b1-9e37-4e37-8377-9e3779b19e37\"],\"requesterPersonID\":\"\",\"size\":\"S\",\"startsAt\":\"2026-12-06T11:30:00+09:00\",\"taskStatus\":\"in_progress\",\"title\":\"푸른약국 계약서 서명\",\"updatedAt\":\"2026-11-25T01:00:00+00:00\"}",
+   "{\"activityID\":\"666ffe5a-666f-466f-86ff-666ffe5a666f\",\"business\":\"베타랩\",\"contactID\":\"\",\"content\":\"\",\"createdAt\":\"2026-11-25T01:00:00+00:00\",\"endsAt\":\"2026-12-07T14:00:00+09:00\",\"isEvent\":true,\"isWholeDay\":false,\"kind\":\"데모\",\"location\":\"\",\"notifyMinutesBefore\":null,\"occurredAt\":\"2026-12-07T14:00:00+09:00\",\"opportunityID\":\"\",\"organizationID\":\"04a7780b-04a7-44a7-8a77-04a7780b04a7\",\"ownerPersonID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"participantIDs\":[\"9e3779b1-9e37-4e37-8377-9e3779b19e37\"],\"requesterPersonID\":\"\",\"size\":\"S\",\"startsAt\":\"2026-12-07T14:00:00+09:00\",\"taskStatus\":\"completed\",\"title\":\"한빛상사 분기 리뷰\",\"updatedAt\":\"2026-11-25T01:00:00+00:00\"}",
+   "{\"activityID\":\"a2def1bc-a2de-42de-8def-a2def1bca2de\",\"business\":\"베타랩\",\"contactID\":\"\",\"content\":\"\",\"createdAt\":\"2026-11-25T01:00:00+00:00\",\"endsAt\":\"2026-12-08T15:30:00+09:00\",\"isEvent\":true,\"isWholeDay\":false,\"kind\":\"통화\",\"location\":\"고객사\",\"notifyMinutesBefore\":null,\"occurredAt\":\"2026-12-08T15:30:00+09:00\",\"opportunityID\":\"\",\"organizationID\":\"41166b6d-4116-4116-8166-41166b6d4116\",\"ownerPersonID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"participantIDs\":[\"9e3779b1-9e37-4e37-8377-9e3779b19e37\"],\"requesterPersonID\":\"\",\"size\":\"S\",\"startsAt\":\"2026-12-08T15:30:00+09:00\",\"taskStatus\":\"planned\",\"title\":\"누리병원 원장 면담\",\"updatedAt\":\"2026-11-25T01:00:00+00:00\"}",
+   "{\"activityID\":\"df4de51e-df4d-4f4d-84de-df4de51edf4d\",\"business\":\"베타랩\",\"contactID\":\"\",\"content\":\"\",\"createdAt\":\"2026-11-25T01:00:00+00:00\",\"endsAt\":\"2026-12-09T16:00:00+09:00\",\"isEvent\":true,\"isWholeDay\":false,\"kind\":\"미팅\",\"location\":\"\",\"notifyMinutesBefore\":null,\"occurredAt\":\"2026-12-09T16:00:00+09:00\",\"opportunityID\":\"\",\"organizationID\":\"7d855ecf-7d85-4d85-8855-7d855ecf7d85\",\"ownerPersonID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"participantIDs\":[\"9e3779b1-9e37-4e37-8377-9e3779b19e37\"],\"requesterPersonID\":\"\",\"size\":\"S\",\"startsAt\":\"2026-12-09T16:00:00+09:00\",\"taskStatus\":\"in_progress\",\"title\":\"다온학원 교육 일정 협의\",\"updatedAt\":\"2026-11-25T01:00:00+00:00\"}",
+   "{\"activityID\":\"1bbcd880-1bbc-4bbc-8bcd-1bbcd8801bbc\",\"business\":\"베타랩\",\"contactID\":\"\",\"content\":\"\",\"createdAt\":\"2026-11-25T01:00:00+00:00\",\"endsAt\":\"2026-12-10T10:00:00+09:00\",\"isEvent\":true,\"isWholeDay\":false,\"kind\":\"방문\",\"location\":\"고객사\",\"notifyMinutesBefore\":null,\"occurredAt\":\"2026-12-10T10:00:00+09:00\",\"opportunityID\":\"\",\"organizationID\":\"b9f45231-b9f4-49f4-8f45-b9f45231b9f4\",\"ownerPersonID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"participantIDs\":[\"9e3779b1-9e37-4e37-8377-9e3779b19e37\"],\"requesterPersonID\":\"\",\"size\":\"S\",\"startsAt\":\"2026-12-10T10:00:00+09:00\",\"taskStatus\":\"completed\",\"title\":\"미래정밀 현장 방문\",\"updatedAt\":\"2026-11-25T01:00:00+00:00\"}",
+   "{\"activityID\":\"582bcbe2-582b-482b-82bc-582bcbe2582b\",\"business\":\"베타랩\",\"contactID\":\"\",\"content\":\"\",\"createdAt\":\"2026-11-25T01:00:00+00:00\",\"endsAt\":\"2026-12-11T11:30:00+09:00\",\"isEvent\":true,\"isWholeDay\":false,\"kind\":\"데모\",\"location\":\"\",\"notifyMinutesBefore\":null,\"occurredAt\":\"2026-12-11T11:30:00+09:00\",\"opportunityID\":\"\",\"organizationID\":\"f6634593-f663-4663-8634-f6634593f663\",\"ownerPersonID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"participantIDs\":[\"9e3779b1-9e37-4e37-8377-9e3779b19e37\"],\"requesterPersonID\":\"\",\"size\":\"S\",\"startsAt\":\"2026-12-11T11:30:00+09:00\",\"taskStatus\":\"planned\",\"title\":\"온누리마트 데모\",\"updatedAt\":\"2026-11-25T01:00:00+00:00\"}",
+   "{\"activityID\":\"949abf44-949a-449a-89ab-949abf44949a\",\"business\":\"베타랩\",\"contactID\":\"\",\"content\":\"\",\"createdAt\":\"2026-11-25T01:00:00+00:00\",\"endsAt\":\"2026-12-12T14:00:00+09:00\",\"isEvent\":true,\"isWholeDay\":false,\"kind\":\"통화\",\"location\":\"고객사\",\"notifyMinutesBefore\":null,\"occurredAt\":\"2026-12-12T14:00:00+09:00\",\"opportunityID\":\"\",\"organizationID\":\"32d238f5-32d2-42d2-8d23-32d238f532d2\",\"ownerPersonID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"participantIDs\":[\"9e3779b1-9e37-4e37-8377-9e3779b19e37\"],\"requesterPersonID\":\"\",\"size\":\"S\",\"startsAt\":\"2026-12-12T14:00:00+09:00\",\"taskStatus\":\"in_progress\",\"title\":\"소담카페 견적 설명\",\"updatedAt\":\"2026-11-25T01:00:00+00:00\"}"
+  ]
+ },
+ "cases": [
+  {
+   "id": "task-same-01",
+   "pool": "task",
+   "statement": "요금제 개편 가격 페이지 반영 업무는 12월 4일이 마감이고 아직 진행 중이다.",
+   "target": 1
+  },
+  {
+   "id": "task-same-02",
+   "pool": "task",
+   "statement": "박예시가 가입 화면 문구 정리 업무를 맡고 있다.",
+   "target": 0
+  },
+  {
+   "id": "task-same-03",
+   "pool": "task",
+   "statement": "최견본은 분기 보고서 작성을 11월 27일에 끝냈다.",
+   "target": 3
+  },
+  {
+   "id": "task-same-04",
+   "pool": "task",
+   "statement": "결제 오류 알림 수정은 이샘플 담당이고 12월 9일까지 해야 한다.",
+   "target": 2
+  },
+  {
+   "id": "task-same-05",
+   "pool": "task",
+   "statement": "요금제 개편 가격 페이지 반영은 이샘플과 박예시가 함께 한다.",
+   "target": 1
+  },
+  {
+   "id": "task-updates-01",
+   "pool": "task",
+   "statement": "요금제 개편 가격 페이지 반영 마감이 12월 11일로 미뤄졌다.",
+   "target": 1
+  },
+  {
+   "id": "task-updates-02",
+   "pool": "task",
+   "statement": "가입 화면 문구 정리 업무는 이제 최견본이 맡는다.",
+   "target": 0
+  },
+  {
+   "id": "task-extends-01",
+   "pool": "task",
+   "statement": "결제 오류 알림 수정은 카드사 응답 코드가 바뀐 게 원인이라서 고치는 것이다.",
+   "target": 2
+  },
+  {
+   "id": "task-extends-02",
+   "pool": "task",
+   "statement": "분기 보고서 작성 때 매출 표는 박예시가 정리해 줬다.",
+   "target": 3
+  },
+  {
+   "id": "attendance-same-01",
+   "pool": "attendance",
+   "statement": "이샘플은 12월 3일 오전 8시 42분에 사무실로 출근했다.",
+   "target": 1
+  },
+  {
+   "id": "attendance-same-02",
+   "pool": "attendance",
+   "statement": "박예시는 12월 3일에 재택으로 10시쯤 출근했다.",
+   "target": 0
+  },
+  {
+   "id": "attendance-same-03",
+   "pool": "attendance",
+   "statement": "이샘플은 12월 3일 저녁 7시 5분에 퇴근했다.",
+   "target": 2
+  },
+  {
+   "id": "attendance-updates-01",
+   "pool": "attendance",
+   "statement": "이샘플의 12월 3일 출근 시각은 실제로는 9시 반이었다.",
+   "target": 1
+  },
+  {
+   "id": "person-same-01",
+   "pool": "person",
+   "statement": "박예시는 퇴사했다.",
+   "target": 1
+  },
+  {
+   "id": "person-same-02",
+   "pool": "person",
+   "statement": "최견본은 관리자 권한을 갖고 있다.",
+   "target": 2
+  },
+  {
+   "id": "person-same-03",
+   "pool": "person",
+   "statement": "이샘플의 메일 주소는 sample@example.com이다.",
+   "target": 0
+  },
+  {
+   "id": "person-updates-01",
+   "pool": "person",
+   "statement": "박예시가 다시 입사해서 지금은 재직 중이다.",
+   "target": 1
+  },
+  {
+   "id": "opportunity-same-01",
+   "pool": "opportunity",
+   "statement": "한빛상사 연간 라이선스 거래는 제안 단계이고 1200만 원짜리다.",
+   "target": 1
+  },
+  {
+   "id": "opportunity-same-02",
+   "pool": "opportunity",
+   "statement": "다온학원 교육 패키지 거래는 450만 원에 성사됐다.",
+   "target": 2
+  },
+  {
+   "id": "opportunity-updates-01",
+   "pool": "opportunity",
+   "statement": "누리병원 도입 상담은 무산됐다.",
+   "target": 0
+  },
+  {
+   "id": "opportunity-extends-01",
+   "pool": "opportunity",
+   "statement": "한빛상사는 라이선스 계약에서 3년 약정을 원한다.",
+   "target": 1
+  },
+  {
+   "id": "activity-same-01",
+   "pool": "activity",
+   "statement": "12월 8일 오후 2시에 한빛상사 본사에서 계약 조건 미팅이 있다.",
+   "target": 1
+  },
+  {
+   "id": "activity-same-02",
+   "pool": "activity",
+   "statement": "누리병원 데모는 12월 10일 오전 10시 반이다.",
+   "target": 0
+  },
+  {
+   "id": "activity-updates-01",
+   "pool": "activity",
+   "statement": "한빛상사 계약 조건 미팅이 12월 9일로 옮겨졌다.",
+   "target": 1
+  },
+  {
+   "id": "activity-extends-01",
+   "pool": "activity",
+   "statement": "누리병원 데모에서는 예약 기능을 중점적으로 보여 주기로 했다.",
+   "target": 0
+  },
+  {
+   "id": "para-task-01",
+   "pool": "task",
+   "statement": "이샘플이 맡은 가격 화면 작업은 이번 주 금요일까지다.",
+   "target": 1
+  },
+  {
+   "id": "para-task-02",
+   "pool": "task",
+   "statement": "박예시가 회원가입 안내 문장을 다듬는 일을 하고 있다.",
+   "target": 0
+  },
+  {
+   "id": "para-task-03",
+   "pool": "task",
+   "statement": "최견본이 지난주에 분기 리포트를 마무리했다.",
+   "target": 3
+  },
+  {
+   "id": "para-task-04",
+   "pool": "task",
+   "statement": "카드 결제가 실패했을 때 나가는 알림을 이샘플이 고치기로 했다.",
+   "target": 2
+  },
+  {
+   "id": "para-attendance-01",
+   "pool": "attendance",
+   "statement": "이샘플은 수요일 아침 9시 전에 회사에 도착했다.",
+   "target": 1
+  },
+  {
+   "id": "para-person-01",
+   "pool": "person",
+   "statement": "박예시는 이제 회사를 그만둔 사람이다.",
+   "target": 1
+  },
+  {
+   "id": "para-person-02",
+   "pool": "person",
+   "statement": "최견본은 관리 설정을 바꿀 수 있는 사람이다.",
+   "target": 2
+  },
+  {
+   "id": "para-opportunity-01",
+   "pool": "opportunity",
+   "statement": "한빛 쪽 라이선스 건은 제안서를 보낸 상태다.",
+   "target": 1
+  },
+  {
+   "id": "para-opportunity-02",
+   "pool": "opportunity",
+   "statement": "다온 교육 상품 계약이 체결됐다.",
+   "target": 2
+  },
+  {
+   "id": "para-activity-01",
+   "pool": "activity",
+   "statement": "다음 주 월요일 오후에 한빛 본사에 가서 계약 얘기를 한다.",
+   "target": 1
+  }
+ ]
+}

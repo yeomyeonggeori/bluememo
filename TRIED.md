@@ -990,3 +990,26 @@ different fact the same. The judge reads a row's field names well enough. The
 sentences were templates written for this measurement; a better template
 might close the gap but would not open one large enough to pay for a writer
 per kind of record. **The record reaches the judge as it answered.**
+
+## Embedding a run's record rows instead of ranking them by wording
+
+`bluememo.Statements` ranks a host's record rows by shared character pairs.
+The hypothesis was that the store's embedder would put the row a statement
+restates nearer the top, especially when the statement paraphrases the row.
+
+`record_row_candidate_eval_test.go` with `testdata/record-row-pools.json`
+ranks thirty-five statements against pools of 10 to 35 rows shaped like what
+one tool call answers, label rows included. Ten of the statements paraphrase
+their row instead of quoting its title. With `embeddinggemma-2` (Q8_0, through
+llama.cpp, with its query and document prompts):
+
+| ranker | recall@1 | recall@2 | recall@3 | recall@5 |
+| --- | --- | --- | --- | --- |
+| wording | 29 | 32 | 33 | 35 / 35 |
+| embedding, statement as document | 25 | 33 | 35 | 35 / 35 |
+| embedding, statement as query | 27 | 33 | 34 | 35 / 35 |
+
+Every ranker put the row in the top five every time. Wording led at the top,
+and the embedder did not earn the call it costs. The misses at the top were
+attendance rows for all three: a time said as "아침 9시 전" against
+`08:42:10`. **Record rows are ranked by wording.**
