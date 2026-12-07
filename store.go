@@ -21,7 +21,7 @@ const (
 	DefaultStaticShare   = 0.2
 	DefaultColdGrace     = 30 * 24 * time.Hour
 	DefaultClaimDuration = 10 * time.Minute
-	databaseFileMode     = 0o600
+	DefaultFileMode      = os.FileMode(0o600)
 )
 
 type Configuration struct {
@@ -31,6 +31,7 @@ type Configuration struct {
 	RerankDepth        int
 	LaneDepth          int
 	EmbeddingModel     string
+	FileMode           os.FileMode
 	Model              LanguageModel
 	Judge              Judge
 	Capacity           int
@@ -71,7 +72,8 @@ func Open(ctx context.Context, path string, configuration Configuration) (*Store
 	if strings.TrimSpace(path) == "" {
 		return nil, ErrNoPath
 	}
-	if errorValue := createPrivateFile(path); errorValue != nil {
+	configuration = withDefaults(configuration)
+	if errorValue := holdFiles(path, configuration.FileMode); errorValue != nil {
 		return nil, errorValue
 	}
 	database, errorValue := sql.Open("sqlite", "file:"+path+"?_pragma=foreign_keys(1)&_pragma=busy_timeout(5000)&_pragma=journal_mode(WAL)")
@@ -82,7 +84,7 @@ func Open(ctx context.Context, path string, configuration Configuration) (*Store
 		database.Close()
 		return nil, errorValue
 	}
-	return &Store{database: database, configuration: withDefaults(configuration)}, nil
+	return &Store{database: database, configuration: configuration}, nil
 }
 
 func (store *Store) Close() error {
@@ -143,12 +145,24 @@ func (store *Store) Tombstones(ctx context.Context) ([]Tombstone, error) {
 	return tombstones, rows.Err()
 }
 
-func createPrivateFile(path string) error {
-	file, errorValue := os.OpenFile(path, os.O_CREATE|os.O_RDWR, databaseFileMode)
+func holdFiles(path string, mode os.FileMode) error {
+	file, errorValue := os.OpenFile(path, os.O_CREATE|os.O_RDWR, mode)
 	if errorValue != nil {
 		return fmt.Errorf("open memory database %s: %w", path, errorValue)
 	}
-	return file.Close()
+	if errorValue := file.Close(); errorValue != nil {
+		return errorValue
+	}
+	for _, held := range []string{path, path + "-wal", path + "-shm"} {
+		errorValue := os.Chmod(held, mode)
+		if errors.Is(errorValue, os.ErrNotExist) {
+			continue
+		}
+		if errorValue != nil {
+			return fmt.Errorf("give %s mode %o: %w", held, mode, errorValue)
+		}
+	}
+	return nil
 }
 
 func applyMigrations(ctx context.Context, database *sql.DB) error {
@@ -209,6 +223,9 @@ func withDefaults(configuration Configuration) Configuration {
 	}
 	if configuration.Location == nil {
 		configuration.Location = time.UTC
+	}
+	if configuration.FileMode == 0 {
+		configuration.FileMode = DefaultFileMode
 	}
 	if configuration.Logger == nil {
 		configuration.Logger = slog.Default()
