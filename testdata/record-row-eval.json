@@ -1,0 +1,446 @@
+{
+ "cases": [
+  {
+   "id": "task-same-01",
+   "kind": "same",
+   "statement": "요금제 개편 가격 페이지 반영 업무는 12월 4일이 마감이고 아직 진행 중이다.",
+   "rows": [
+    "이샘플은 매주 월요일 주간회의에 참석한다.",
+    "{\"business\":\"알파사업\",\"canDelete\":true,\"canUpdate\":true,\"content\":\"가입 화면 문구 정리\",\"createdAt\":\"2026-11-20T01:02:03.123456+00:00\",\"endDate\":\"2026-12-11\",\"opportunityID\":\"\",\"organizationID\":\"\",\"ownerID\":\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\",\"ownerName\":\"박예시\",\"parentTaskID\":\"\",\"participantIDs\":[\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\"],\"participantNames\":[\"박예시\"],\"participantPresentations\":[{\"displayName\":\"박예시\",\"email\":\"park@example.com\",\"mention\":\"@박예시\",\"personID\":\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\"}],\"requesterID\":\"\",\"requesterName\":\"\",\"size\":\"S\",\"startDate\":\"\",\"status\":\"planned\",\"taskID\":\"17156075-1715-4715-8156-171560751715\",\"type\":\"개선\",\"weekCode\":\"\"}",
+    "{\"business\":\"알파사업\",\"canDelete\":true,\"canUpdate\":true,\"content\":\"요금제 개편 가격 페이지 반영\",\"createdAt\":\"2026-11-20T01:02:03.123456+00:00\",\"endDate\":\"2026-12-04\",\"opportunityID\":\"\",\"organizationID\":\"\",\"ownerID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"ownerName\":\"이샘플\",\"parentTaskID\":\"\",\"participantIDs\":[\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\"],\"participantNames\":[\"이샘플\",\"박예시\"],\"participantPresentations\":[{\"displayName\":\"이샘플\",\"email\":\"sample@example.com\",\"mention\":\"@이샘플\",\"personID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\"},{\"displayName\":\"박예시\",\"email\":\"park@example.com\",\"mention\":\"@박예시\",\"personID\":\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\"}],\"requesterID\":\"\",\"requesterName\":\"\",\"size\":\"L\",\"startDate\":\"2026-12-01\",\"status\":\"in_progress\",\"taskID\":\"78dde6c4-78dd-48dd-8dde-78dde6c478dd\",\"type\":\"기능\",\"weekCode\":\"\"}",
+    "{\"business\":\"알파사업\",\"canDelete\":true,\"canUpdate\":true,\"content\":\"결제 오류 알림 수정\",\"createdAt\":\"2026-11-20T01:02:03.123456+00:00\",\"endDate\":\"2026-12-09\",\"opportunityID\":\"\",\"organizationID\":\"\",\"ownerID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"ownerName\":\"이샘플\",\"parentTaskID\":\"\",\"participantIDs\":[\"9e3779b1-9e37-4e37-8377-9e3779b19e37\"],\"participantNames\":[\"이샘플\"],\"participantPresentations\":[{\"displayName\":\"이샘플\",\"email\":\"sample@example.com\",\"mention\":\"@이샘플\",\"personID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\"}],\"requesterID\":\"\",\"requesterName\":\"\",\"size\":\"S\",\"startDate\":\"\",\"status\":\"planned\",\"taskID\":\"538453d7-5384-4384-8845-538453d75384\",\"type\":\"수정\",\"weekCode\":\"\"}"
+   ],
+   "sentences": [
+    "이샘플은 매주 월요일 주간회의에 참석한다.",
+    "업무 '가입 화면 문구 정리'(알파사업, 개선, 크기 S)의 담당자는 박예시이고 마감은 2026-12-11이고 상태는 예정이다.",
+    "업무 '요금제 개편 가격 페이지 반영'(알파사업, 기능, 크기 L)의 담당자는 이샘플이고 참여자는 이샘플, 박예시이며 기간은 2026-12-01부터 2026-12-04까지, 상태는 진행 중이다.",
+    "업무 '결제 오류 알림 수정'(알파사업, 수정, 크기 S)의 담당자는 이샘플이고 마감은 2026-12-09이고 상태는 예정이다."
+   ],
+   "target": 2
+  },
+  {
+   "id": "task-same-02",
+   "kind": "same",
+   "statement": "박예시가 가입 화면 문구 정리 업무를 맡고 있다.",
+   "rows": [
+    "{\"business\":\"알파사업\",\"canDelete\":true,\"canUpdate\":true,\"content\":\"요금제 개편 가격 페이지 반영\",\"createdAt\":\"2026-11-20T01:02:03.123456+00:00\",\"endDate\":\"2026-12-04\",\"opportunityID\":\"\",\"organizationID\":\"\",\"ownerID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"ownerName\":\"이샘플\",\"parentTaskID\":\"\",\"participantIDs\":[\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\"],\"participantNames\":[\"이샘플\",\"박예시\"],\"participantPresentations\":[{\"displayName\":\"이샘플\",\"email\":\"sample@example.com\",\"mention\":\"@이샘플\",\"personID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\"},{\"displayName\":\"박예시\",\"email\":\"park@example.com\",\"mention\":\"@박예시\",\"personID\":\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\"}],\"requesterID\":\"\",\"requesterName\":\"\",\"size\":\"L\",\"startDate\":\"2026-12-01\",\"status\":\"in_progress\",\"taskID\":\"78dde6c4-78dd-48dd-8dde-78dde6c478dd\",\"type\":\"기능\",\"weekCode\":\"\"}",
+    "{\"business\":\"알파사업\",\"canDelete\":true,\"canUpdate\":true,\"content\":\"가입 화면 문구 정리\",\"createdAt\":\"2026-11-20T01:02:03.123456+00:00\",\"endDate\":\"2026-12-11\",\"opportunityID\":\"\",\"organizationID\":\"\",\"ownerID\":\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\",\"ownerName\":\"박예시\",\"parentTaskID\":\"\",\"participantIDs\":[\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\"],\"participantNames\":[\"박예시\"],\"participantPresentations\":[{\"displayName\":\"박예시\",\"email\":\"park@example.com\",\"mention\":\"@박예시\",\"personID\":\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\"}],\"requesterID\":\"\",\"requesterName\":\"\",\"size\":\"S\",\"startDate\":\"\",\"status\":\"planned\",\"taskID\":\"17156075-1715-4715-8156-171560751715\",\"type\":\"개선\",\"weekCode\":\"\"}"
+   ],
+   "sentences": [
+    "업무 '요금제 개편 가격 페이지 반영'(알파사업, 기능, 크기 L)의 담당자는 이샘플이고 참여자는 이샘플, 박예시이며 기간은 2026-12-01부터 2026-12-04까지, 상태는 진행 중이다.",
+    "업무 '가입 화면 문구 정리'(알파사업, 개선, 크기 S)의 담당자는 박예시이고 마감은 2026-12-11이고 상태는 예정이다."
+   ],
+   "target": 1
+  },
+  {
+   "id": "task-same-03",
+   "kind": "same",
+   "statement": "최견본은 분기 보고서 작성을 11월 27일에 끝냈다.",
+   "rows": [
+    "최견본은 오후 6시 이후에는 메신저를 보지 않는다.",
+    "{\"business\":\"베타랩\",\"canDelete\":true,\"canUpdate\":true,\"content\":\"분기 보고서 작성\",\"createdAt\":\"2026-11-20T01:02:03.123456+00:00\",\"endDate\":\"2026-11-27\",\"opportunityID\":\"\",\"organizationID\":\"\",\"ownerID\":\"daa66d13-daa6-4aa6-8a66-daa66d13daa6\",\"ownerName\":\"최견본\",\"parentTaskID\":\"\",\"participantIDs\":[\"daa66d13-daa6-4aa6-8a66-daa66d13daa6\"],\"participantNames\":[\"최견본\"],\"participantPresentations\":[{\"displayName\":\"최견본\",\"email\":\"choi@example.com\",\"mention\":\"@최견본\",\"personID\":\"daa66d13-daa6-4aa6-8a66-daa66d13daa6\"}],\"requesterID\":\"\",\"requesterName\":\"\",\"size\":\"M\",\"startDate\":\"2026-11-23\",\"status\":\"completed\",\"taskID\":\"b54cda26-b54c-454c-84cd-b54cda26b54c\",\"type\":\"기획\",\"weekCode\":\"\"}",
+    "{\"business\":\"알파사업\",\"canDelete\":true,\"canUpdate\":true,\"content\":\"가입 화면 문구 정리\",\"createdAt\":\"2026-11-20T01:02:03.123456+00:00\",\"endDate\":\"2026-12-11\",\"opportunityID\":\"\",\"organizationID\":\"\",\"ownerID\":\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\",\"ownerName\":\"박예시\",\"parentTaskID\":\"\",\"participantIDs\":[\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\"],\"participantNames\":[\"박예시\"],\"participantPresentations\":[{\"displayName\":\"박예시\",\"email\":\"park@example.com\",\"mention\":\"@박예시\",\"personID\":\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\"}],\"requesterID\":\"\",\"requesterName\":\"\",\"size\":\"S\",\"startDate\":\"\",\"status\":\"planned\",\"taskID\":\"17156075-1715-4715-8156-171560751715\",\"type\":\"개선\",\"weekCode\":\"\"}"
+   ],
+   "sentences": [
+    "최견본은 오후 6시 이후에는 메신저를 보지 않는다.",
+    "업무 '분기 보고서 작성'(베타랩, 기획, 크기 M)의 담당자는 최견본이고 기간은 2026-11-23부터 2026-11-27까지, 상태는 완료이다.",
+    "업무 '가입 화면 문구 정리'(알파사업, 개선, 크기 S)의 담당자는 박예시이고 마감은 2026-12-11이고 상태는 예정이다."
+   ],
+   "target": 1
+  },
+  {
+   "id": "task-same-04",
+   "kind": "same",
+   "statement": "결제 오류 알림 수정은 이샘플 담당이고 12월 9일까지 해야 한다.",
+   "rows": [
+    "{\"business\":\"알파사업\",\"canDelete\":true,\"canUpdate\":true,\"content\":\"요금제 개편 가격 페이지 반영\",\"createdAt\":\"2026-11-20T01:02:03.123456+00:00\",\"endDate\":\"2026-12-04\",\"opportunityID\":\"\",\"organizationID\":\"\",\"ownerID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"ownerName\":\"이샘플\",\"parentTaskID\":\"\",\"participantIDs\":[\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\"],\"participantNames\":[\"이샘플\",\"박예시\"],\"participantPresentations\":[{\"displayName\":\"이샘플\",\"email\":\"sample@example.com\",\"mention\":\"@이샘플\",\"personID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\"},{\"displayName\":\"박예시\",\"email\":\"park@example.com\",\"mention\":\"@박예시\",\"personID\":\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\"}],\"requesterID\":\"\",\"requesterName\":\"\",\"size\":\"L\",\"startDate\":\"2026-12-01\",\"status\":\"in_progress\",\"taskID\":\"78dde6c4-78dd-48dd-8dde-78dde6c478dd\",\"type\":\"기능\",\"weekCode\":\"\"}",
+    "{\"business\":\"알파사업\",\"canDelete\":true,\"canUpdate\":true,\"content\":\"결제 오류 알림 수정\",\"createdAt\":\"2026-11-20T01:02:03.123456+00:00\",\"endDate\":\"2026-12-09\",\"opportunityID\":\"\",\"organizationID\":\"\",\"ownerID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"ownerName\":\"이샘플\",\"parentTaskID\":\"\",\"participantIDs\":[\"9e3779b1-9e37-4e37-8377-9e3779b19e37\"],\"participantNames\":[\"이샘플\"],\"participantPresentations\":[{\"displayName\":\"이샘플\",\"email\":\"sample@example.com\",\"mention\":\"@이샘플\",\"personID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\"}],\"requesterID\":\"\",\"requesterName\":\"\",\"size\":\"S\",\"startDate\":\"\",\"status\":\"planned\",\"taskID\":\"538453d7-5384-4384-8845-538453d75384\",\"type\":\"수정\",\"weekCode\":\"\"}",
+    "{\"business\":\"알파사업\",\"canDelete\":true,\"canUpdate\":true,\"content\":\"가입 화면 문구 정리\",\"createdAt\":\"2026-11-20T01:02:03.123456+00:00\",\"endDate\":\"2026-12-11\",\"opportunityID\":\"\",\"organizationID\":\"\",\"ownerID\":\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\",\"ownerName\":\"박예시\",\"parentTaskID\":\"\",\"participantIDs\":[\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\"],\"participantNames\":[\"박예시\"],\"participantPresentations\":[{\"displayName\":\"박예시\",\"email\":\"park@example.com\",\"mention\":\"@박예시\",\"personID\":\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\"}],\"requesterID\":\"\",\"requesterName\":\"\",\"size\":\"S\",\"startDate\":\"\",\"status\":\"planned\",\"taskID\":\"17156075-1715-4715-8156-171560751715\",\"type\":\"개선\",\"weekCode\":\"\"}"
+   ],
+   "sentences": [
+    "업무 '요금제 개편 가격 페이지 반영'(알파사업, 기능, 크기 L)의 담당자는 이샘플이고 참여자는 이샘플, 박예시이며 기간은 2026-12-01부터 2026-12-04까지, 상태는 진행 중이다.",
+    "업무 '결제 오류 알림 수정'(알파사업, 수정, 크기 S)의 담당자는 이샘플이고 마감은 2026-12-09이고 상태는 예정이다.",
+    "업무 '가입 화면 문구 정리'(알파사업, 개선, 크기 S)의 담당자는 박예시이고 마감은 2026-12-11이고 상태는 예정이다."
+   ],
+   "target": 1
+  },
+  {
+   "id": "task-same-05",
+   "kind": "same",
+   "statement": "요금제 개편 가격 페이지 반영은 이샘플과 박예시가 함께 한다.",
+   "rows": [
+    "{\"business\":\"알파사업\",\"canDelete\":true,\"canUpdate\":true,\"content\":\"요금제 개편 가격 페이지 반영\",\"createdAt\":\"2026-11-20T01:02:03.123456+00:00\",\"endDate\":\"2026-12-04\",\"opportunityID\":\"\",\"organizationID\":\"\",\"ownerID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"ownerName\":\"이샘플\",\"parentTaskID\":\"\",\"participantIDs\":[\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\"],\"participantNames\":[\"이샘플\",\"박예시\"],\"participantPresentations\":[{\"displayName\":\"이샘플\",\"email\":\"sample@example.com\",\"mention\":\"@이샘플\",\"personID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\"},{\"displayName\":\"박예시\",\"email\":\"park@example.com\",\"mention\":\"@박예시\",\"personID\":\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\"}],\"requesterID\":\"\",\"requesterName\":\"\",\"size\":\"L\",\"startDate\":\"2026-12-01\",\"status\":\"in_progress\",\"taskID\":\"78dde6c4-78dd-48dd-8dde-78dde6c478dd\",\"type\":\"기능\",\"weekCode\":\"\"}",
+    "{\"business\":\"베타랩\",\"canDelete\":true,\"canUpdate\":true,\"content\":\"분기 보고서 작성\",\"createdAt\":\"2026-11-20T01:02:03.123456+00:00\",\"endDate\":\"2026-11-27\",\"opportunityID\":\"\",\"organizationID\":\"\",\"ownerID\":\"daa66d13-daa6-4aa6-8a66-daa66d13daa6\",\"ownerName\":\"최견본\",\"parentTaskID\":\"\",\"participantIDs\":[\"daa66d13-daa6-4aa6-8a66-daa66d13daa6\"],\"participantNames\":[\"최견본\"],\"participantPresentations\":[{\"displayName\":\"최견본\",\"email\":\"choi@example.com\",\"mention\":\"@최견본\",\"personID\":\"daa66d13-daa6-4aa6-8a66-daa66d13daa6\"}],\"requesterID\":\"\",\"requesterName\":\"\",\"size\":\"M\",\"startDate\":\"2026-11-23\",\"status\":\"completed\",\"taskID\":\"b54cda26-b54c-454c-84cd-b54cda26b54c\",\"type\":\"기획\",\"weekCode\":\"\"}"
+   ],
+   "sentences": [
+    "업무 '요금제 개편 가격 페이지 반영'(알파사업, 기능, 크기 L)의 담당자는 이샘플이고 참여자는 이샘플, 박예시이며 기간은 2026-12-01부터 2026-12-04까지, 상태는 진행 중이다.",
+    "업무 '분기 보고서 작성'(베타랩, 기획, 크기 M)의 담당자는 최견본이고 기간은 2026-11-23부터 2026-11-27까지, 상태는 완료이다."
+   ],
+   "target": 0
+  },
+  {
+   "id": "task-updates-01",
+   "kind": "updates",
+   "statement": "요금제 개편 가격 페이지 반영 마감이 12월 11일로 미뤄졌다.",
+   "rows": [
+    "{\"business\":\"알파사업\",\"canDelete\":true,\"canUpdate\":true,\"content\":\"요금제 개편 가격 페이지 반영\",\"createdAt\":\"2026-11-20T01:02:03.123456+00:00\",\"endDate\":\"2026-12-04\",\"opportunityID\":\"\",\"organizationID\":\"\",\"ownerID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"ownerName\":\"이샘플\",\"parentTaskID\":\"\",\"participantIDs\":[\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\"],\"participantNames\":[\"이샘플\",\"박예시\"],\"participantPresentations\":[{\"displayName\":\"이샘플\",\"email\":\"sample@example.com\",\"mention\":\"@이샘플\",\"personID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\"},{\"displayName\":\"박예시\",\"email\":\"park@example.com\",\"mention\":\"@박예시\",\"personID\":\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\"}],\"requesterID\":\"\",\"requesterName\":\"\",\"size\":\"L\",\"startDate\":\"2026-12-01\",\"status\":\"in_progress\",\"taskID\":\"78dde6c4-78dd-48dd-8dde-78dde6c478dd\",\"type\":\"기능\",\"weekCode\":\"\"}",
+    "{\"business\":\"알파사업\",\"canDelete\":true,\"canUpdate\":true,\"content\":\"가입 화면 문구 정리\",\"createdAt\":\"2026-11-20T01:02:03.123456+00:00\",\"endDate\":\"2026-12-11\",\"opportunityID\":\"\",\"organizationID\":\"\",\"ownerID\":\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\",\"ownerName\":\"박예시\",\"parentTaskID\":\"\",\"participantIDs\":[\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\"],\"participantNames\":[\"박예시\"],\"participantPresentations\":[{\"displayName\":\"박예시\",\"email\":\"park@example.com\",\"mention\":\"@박예시\",\"personID\":\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\"}],\"requesterID\":\"\",\"requesterName\":\"\",\"size\":\"S\",\"startDate\":\"\",\"status\":\"planned\",\"taskID\":\"17156075-1715-4715-8156-171560751715\",\"type\":\"개선\",\"weekCode\":\"\"}"
+   ],
+   "sentences": [
+    "업무 '요금제 개편 가격 페이지 반영'(알파사업, 기능, 크기 L)의 담당자는 이샘플이고 참여자는 이샘플, 박예시이며 기간은 2026-12-01부터 2026-12-04까지, 상태는 진행 중이다.",
+    "업무 '가입 화면 문구 정리'(알파사업, 개선, 크기 S)의 담당자는 박예시이고 마감은 2026-12-11이고 상태는 예정이다."
+   ],
+   "target": 0
+  },
+  {
+   "id": "task-updates-02",
+   "kind": "updates",
+   "statement": "가입 화면 문구 정리 업무는 이제 최견본이 맡는다.",
+   "rows": [
+    "박예시는 커피보다 차를 좋아한다.",
+    "{\"business\":\"알파사업\",\"canDelete\":true,\"canUpdate\":true,\"content\":\"가입 화면 문구 정리\",\"createdAt\":\"2026-11-20T01:02:03.123456+00:00\",\"endDate\":\"2026-12-11\",\"opportunityID\":\"\",\"organizationID\":\"\",\"ownerID\":\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\",\"ownerName\":\"박예시\",\"parentTaskID\":\"\",\"participantIDs\":[\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\"],\"participantNames\":[\"박예시\"],\"participantPresentations\":[{\"displayName\":\"박예시\",\"email\":\"park@example.com\",\"mention\":\"@박예시\",\"personID\":\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\"}],\"requesterID\":\"\",\"requesterName\":\"\",\"size\":\"S\",\"startDate\":\"\",\"status\":\"planned\",\"taskID\":\"17156075-1715-4715-8156-171560751715\",\"type\":\"개선\",\"weekCode\":\"\"}",
+    "{\"business\":\"알파사업\",\"canDelete\":true,\"canUpdate\":true,\"content\":\"결제 오류 알림 수정\",\"createdAt\":\"2026-11-20T01:02:03.123456+00:00\",\"endDate\":\"2026-12-09\",\"opportunityID\":\"\",\"organizationID\":\"\",\"ownerID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"ownerName\":\"이샘플\",\"parentTaskID\":\"\",\"participantIDs\":[\"9e3779b1-9e37-4e37-8377-9e3779b19e37\"],\"participantNames\":[\"이샘플\"],\"participantPresentations\":[{\"displayName\":\"이샘플\",\"email\":\"sample@example.com\",\"mention\":\"@이샘플\",\"personID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\"}],\"requesterID\":\"\",\"requesterName\":\"\",\"size\":\"S\",\"startDate\":\"\",\"status\":\"planned\",\"taskID\":\"538453d7-5384-4384-8845-538453d75384\",\"type\":\"수정\",\"weekCode\":\"\"}"
+   ],
+   "sentences": [
+    "박예시는 커피보다 차를 좋아한다.",
+    "업무 '가입 화면 문구 정리'(알파사업, 개선, 크기 S)의 담당자는 박예시이고 마감은 2026-12-11이고 상태는 예정이다.",
+    "업무 '결제 오류 알림 수정'(알파사업, 수정, 크기 S)의 담당자는 이샘플이고 마감은 2026-12-09이고 상태는 예정이다."
+   ],
+   "target": 1
+  },
+  {
+   "id": "task-extends-01",
+   "kind": "extends",
+   "statement": "결제 오류 알림 수정은 카드사 응답 코드가 바뀐 게 원인이라서 고치는 것이다.",
+   "rows": [
+    "{\"business\":\"알파사업\",\"canDelete\":true,\"canUpdate\":true,\"content\":\"결제 오류 알림 수정\",\"createdAt\":\"2026-11-20T01:02:03.123456+00:00\",\"endDate\":\"2026-12-09\",\"opportunityID\":\"\",\"organizationID\":\"\",\"ownerID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"ownerName\":\"이샘플\",\"parentTaskID\":\"\",\"participantIDs\":[\"9e3779b1-9e37-4e37-8377-9e3779b19e37\"],\"participantNames\":[\"이샘플\"],\"participantPresentations\":[{\"displayName\":\"이샘플\",\"email\":\"sample@example.com\",\"mention\":\"@이샘플\",\"personID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\"}],\"requesterID\":\"\",\"requesterName\":\"\",\"size\":\"S\",\"startDate\":\"\",\"status\":\"planned\",\"taskID\":\"538453d7-5384-4384-8845-538453d75384\",\"type\":\"수정\",\"weekCode\":\"\"}",
+    "{\"business\":\"알파사업\",\"canDelete\":true,\"canUpdate\":true,\"content\":\"요금제 개편 가격 페이지 반영\",\"createdAt\":\"2026-11-20T01:02:03.123456+00:00\",\"endDate\":\"2026-12-04\",\"opportunityID\":\"\",\"organizationID\":\"\",\"ownerID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"ownerName\":\"이샘플\",\"parentTaskID\":\"\",\"participantIDs\":[\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\"],\"participantNames\":[\"이샘플\",\"박예시\"],\"participantPresentations\":[{\"displayName\":\"이샘플\",\"email\":\"sample@example.com\",\"mention\":\"@이샘플\",\"personID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\"},{\"displayName\":\"박예시\",\"email\":\"park@example.com\",\"mention\":\"@박예시\",\"personID\":\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\"}],\"requesterID\":\"\",\"requesterName\":\"\",\"size\":\"L\",\"startDate\":\"2026-12-01\",\"status\":\"in_progress\",\"taskID\":\"78dde6c4-78dd-48dd-8dde-78dde6c478dd\",\"type\":\"기능\",\"weekCode\":\"\"}"
+   ],
+   "sentences": [
+    "업무 '결제 오류 알림 수정'(알파사업, 수정, 크기 S)의 담당자는 이샘플이고 마감은 2026-12-09이고 상태는 예정이다.",
+    "업무 '요금제 개편 가격 페이지 반영'(알파사업, 기능, 크기 L)의 담당자는 이샘플이고 참여자는 이샘플, 박예시이며 기간은 2026-12-01부터 2026-12-04까지, 상태는 진행 중이다."
+   ],
+   "target": 0
+  },
+  {
+   "id": "task-extends-02",
+   "kind": "extends",
+   "statement": "분기 보고서 작성 때 매출 표는 박예시가 정리해 줬다.",
+   "rows": [
+    "{\"business\":\"베타랩\",\"canDelete\":true,\"canUpdate\":true,\"content\":\"분기 보고서 작성\",\"createdAt\":\"2026-11-20T01:02:03.123456+00:00\",\"endDate\":\"2026-11-27\",\"opportunityID\":\"\",\"organizationID\":\"\",\"ownerID\":\"daa66d13-daa6-4aa6-8a66-daa66d13daa6\",\"ownerName\":\"최견본\",\"parentTaskID\":\"\",\"participantIDs\":[\"daa66d13-daa6-4aa6-8a66-daa66d13daa6\"],\"participantNames\":[\"최견본\"],\"participantPresentations\":[{\"displayName\":\"최견본\",\"email\":\"choi@example.com\",\"mention\":\"@최견본\",\"personID\":\"daa66d13-daa6-4aa6-8a66-daa66d13daa6\"}],\"requesterID\":\"\",\"requesterName\":\"\",\"size\":\"M\",\"startDate\":\"2026-11-23\",\"status\":\"completed\",\"taskID\":\"b54cda26-b54c-454c-84cd-b54cda26b54c\",\"type\":\"기획\",\"weekCode\":\"\"}"
+   ],
+   "sentences": [
+    "업무 '분기 보고서 작성'(베타랩, 기획, 크기 M)의 담당자는 최견본이고 기간은 2026-11-23부터 2026-11-27까지, 상태는 완료이다."
+   ],
+   "target": 0
+  },
+  {
+   "id": "task-unrelated-01",
+   "kind": "unrelated",
+   "statement": "이샘플은 요금제 개편이 끝나면 휴가를 갈 계획이다.",
+   "rows": [
+    "이샘플은 매주 월요일 주간회의에 참석한다.",
+    "{\"business\":\"알파사업\",\"canDelete\":true,\"canUpdate\":true,\"content\":\"가입 화면 문구 정리\",\"createdAt\":\"2026-11-20T01:02:03.123456+00:00\",\"endDate\":\"2026-12-11\",\"opportunityID\":\"\",\"organizationID\":\"\",\"ownerID\":\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\",\"ownerName\":\"박예시\",\"parentTaskID\":\"\",\"participantIDs\":[\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\"],\"participantNames\":[\"박예시\"],\"participantPresentations\":[{\"displayName\":\"박예시\",\"email\":\"park@example.com\",\"mention\":\"@박예시\",\"personID\":\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\"}],\"requesterID\":\"\",\"requesterName\":\"\",\"size\":\"S\",\"startDate\":\"\",\"status\":\"planned\",\"taskID\":\"17156075-1715-4715-8156-171560751715\",\"type\":\"개선\",\"weekCode\":\"\"}",
+    "{\"business\":\"베타랩\",\"canDelete\":true,\"canUpdate\":true,\"content\":\"분기 보고서 작성\",\"createdAt\":\"2026-11-20T01:02:03.123456+00:00\",\"endDate\":\"2026-11-27\",\"opportunityID\":\"\",\"organizationID\":\"\",\"ownerID\":\"daa66d13-daa6-4aa6-8a66-daa66d13daa6\",\"ownerName\":\"최견본\",\"parentTaskID\":\"\",\"participantIDs\":[\"daa66d13-daa6-4aa6-8a66-daa66d13daa6\"],\"participantNames\":[\"최견본\"],\"participantPresentations\":[{\"displayName\":\"최견본\",\"email\":\"choi@example.com\",\"mention\":\"@최견본\",\"personID\":\"daa66d13-daa6-4aa6-8a66-daa66d13daa6\"}],\"requesterID\":\"\",\"requesterName\":\"\",\"size\":\"M\",\"startDate\":\"2026-11-23\",\"status\":\"completed\",\"taskID\":\"b54cda26-b54c-454c-84cd-b54cda26b54c\",\"type\":\"기획\",\"weekCode\":\"\"}"
+   ],
+   "sentences": [
+    "이샘플은 매주 월요일 주간회의에 참석한다.",
+    "업무 '가입 화면 문구 정리'(알파사업, 개선, 크기 S)의 담당자는 박예시이고 마감은 2026-12-11이고 상태는 예정이다.",
+    "업무 '분기 보고서 작성'(베타랩, 기획, 크기 M)의 담당자는 최견본이고 기간은 2026-11-23부터 2026-11-27까지, 상태는 완료이다."
+   ],
+   "target": -1
+  },
+  {
+   "id": "task-unrelated-02",
+   "kind": "unrelated",
+   "statement": "가입 화면 디자인 시안은 외주 업체가 만든다.",
+   "rows": [
+    "{\"business\":\"알파사업\",\"canDelete\":true,\"canUpdate\":true,\"content\":\"요금제 개편 가격 페이지 반영\",\"createdAt\":\"2026-11-20T01:02:03.123456+00:00\",\"endDate\":\"2026-12-04\",\"opportunityID\":\"\",\"organizationID\":\"\",\"ownerID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"ownerName\":\"이샘플\",\"parentTaskID\":\"\",\"participantIDs\":[\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\"],\"participantNames\":[\"이샘플\",\"박예시\"],\"participantPresentations\":[{\"displayName\":\"이샘플\",\"email\":\"sample@example.com\",\"mention\":\"@이샘플\",\"personID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\"},{\"displayName\":\"박예시\",\"email\":\"park@example.com\",\"mention\":\"@박예시\",\"personID\":\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\"}],\"requesterID\":\"\",\"requesterName\":\"\",\"size\":\"L\",\"startDate\":\"2026-12-01\",\"status\":\"in_progress\",\"taskID\":\"78dde6c4-78dd-48dd-8dde-78dde6c478dd\",\"type\":\"기능\",\"weekCode\":\"\"}",
+    "{\"business\":\"알파사업\",\"canDelete\":true,\"canUpdate\":true,\"content\":\"결제 오류 알림 수정\",\"createdAt\":\"2026-11-20T01:02:03.123456+00:00\",\"endDate\":\"2026-12-09\",\"opportunityID\":\"\",\"organizationID\":\"\",\"ownerID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"ownerName\":\"이샘플\",\"parentTaskID\":\"\",\"participantIDs\":[\"9e3779b1-9e37-4e37-8377-9e3779b19e37\"],\"participantNames\":[\"이샘플\"],\"participantPresentations\":[{\"displayName\":\"이샘플\",\"email\":\"sample@example.com\",\"mention\":\"@이샘플\",\"personID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\"}],\"requesterID\":\"\",\"requesterName\":\"\",\"size\":\"S\",\"startDate\":\"\",\"status\":\"planned\",\"taskID\":\"538453d7-5384-4384-8845-538453d75384\",\"type\":\"수정\",\"weekCode\":\"\"}"
+   ],
+   "sentences": [
+    "업무 '요금제 개편 가격 페이지 반영'(알파사업, 기능, 크기 L)의 담당자는 이샘플이고 참여자는 이샘플, 박예시이며 기간은 2026-12-01부터 2026-12-04까지, 상태는 진행 중이다.",
+    "업무 '결제 오류 알림 수정'(알파사업, 수정, 크기 S)의 담당자는 이샘플이고 마감은 2026-12-09이고 상태는 예정이다."
+   ],
+   "target": -1
+  },
+  {
+   "id": "attendance-same-01",
+   "kind": "same",
+   "statement": "이샘플은 12월 3일 오전 8시 42분에 사무실로 출근했다.",
+   "rows": [
+    "{\"date\":\"2026-12-03\",\"eventID\":\"2e2ac0ea-2e2a-4e2a-82ac-2e2ac0ea2e2a\",\"kind\":\"clock_in\",\"location\":\"재택\",\"occurredAt\":\"2026-12-03T00:00:00.000Z\",\"originalDate\":null,\"originalOccurredAt\":null,\"originalTime\":null,\"person\":\"박예시\",\"personID\":\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\",\"reason\":null,\"time\":\"10:01:02\",\"wasCorrected\":false}",
+    "{\"date\":\"2026-12-03\",\"eventID\":\"f1bbcd88-f1bb-41bb-8bbc-f1bbcd88f1bb\",\"kind\":\"clock_in\",\"location\":\"사무실\",\"occurredAt\":\"2026-12-03T00:00:00.000Z\",\"originalDate\":null,\"originalOccurredAt\":null,\"originalTime\":null,\"person\":\"이샘플\",\"personID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"reason\":null,\"time\":\"08:42:10\",\"wasCorrected\":false}",
+    "{\"date\":\"2026-12-03\",\"eventID\":\"8ff34739-8ff3-4ff3-8f34-8ff347398ff3\",\"kind\":\"clock_out\",\"location\":\"사무실\",\"occurredAt\":\"2026-12-03T00:00:00.000Z\",\"originalDate\":null,\"originalOccurredAt\":null,\"originalTime\":null,\"person\":\"이샘플\",\"personID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"reason\":null,\"time\":\"19:05:44\",\"wasCorrected\":false}"
+   ],
+   "sentences": [
+    "박예시는 2026-12-03 10:01에 재택에서 출근했다.",
+    "이샘플은 2026-12-03 08:42에 사무실에서 출근했다.",
+    "이샘플은 2026-12-03 19:05에 사무실에서 퇴근했다."
+   ],
+   "target": 1
+  },
+  {
+   "id": "attendance-same-02",
+   "kind": "same",
+   "statement": "박예시는 12월 3일에 재택으로 10시쯤 출근했다.",
+   "rows": [
+    "박예시는 커피보다 차를 좋아한다.",
+    "{\"date\":\"2026-12-03\",\"eventID\":\"f1bbcd88-f1bb-41bb-8bbc-f1bbcd88f1bb\",\"kind\":\"clock_in\",\"location\":\"사무실\",\"occurredAt\":\"2026-12-03T00:00:00.000Z\",\"originalDate\":null,\"originalOccurredAt\":null,\"originalTime\":null,\"person\":\"이샘플\",\"personID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"reason\":null,\"time\":\"08:42:10\",\"wasCorrected\":false}",
+    "{\"date\":\"2026-12-03\",\"eventID\":\"2e2ac0ea-2e2a-4e2a-82ac-2e2ac0ea2e2a\",\"kind\":\"clock_in\",\"location\":\"재택\",\"occurredAt\":\"2026-12-03T00:00:00.000Z\",\"originalDate\":null,\"originalOccurredAt\":null,\"originalTime\":null,\"person\":\"박예시\",\"personID\":\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\",\"reason\":null,\"time\":\"10:01:02\",\"wasCorrected\":false}"
+   ],
+   "sentences": [
+    "박예시는 커피보다 차를 좋아한다.",
+    "이샘플은 2026-12-03 08:42에 사무실에서 출근했다.",
+    "박예시는 2026-12-03 10:01에 재택에서 출근했다."
+   ],
+   "target": 2
+  },
+  {
+   "id": "attendance-same-03",
+   "kind": "same",
+   "statement": "이샘플은 12월 3일 저녁 7시 5분에 퇴근했다.",
+   "rows": [
+    "{\"date\":\"2026-12-03\",\"eventID\":\"f1bbcd88-f1bb-41bb-8bbc-f1bbcd88f1bb\",\"kind\":\"clock_in\",\"location\":\"사무실\",\"occurredAt\":\"2026-12-03T00:00:00.000Z\",\"originalDate\":null,\"originalOccurredAt\":null,\"originalTime\":null,\"person\":\"이샘플\",\"personID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"reason\":null,\"time\":\"08:42:10\",\"wasCorrected\":false}",
+    "{\"date\":\"2026-12-03\",\"eventID\":\"8ff34739-8ff3-4ff3-8f34-8ff347398ff3\",\"kind\":\"clock_out\",\"location\":\"사무실\",\"occurredAt\":\"2026-12-03T00:00:00.000Z\",\"originalDate\":null,\"originalOccurredAt\":null,\"originalTime\":null,\"person\":\"이샘플\",\"personID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"reason\":null,\"time\":\"19:05:44\",\"wasCorrected\":false}"
+   ],
+   "sentences": [
+    "이샘플은 2026-12-03 08:42에 사무실에서 출근했다.",
+    "이샘플은 2026-12-03 19:05에 사무실에서 퇴근했다."
+   ],
+   "target": 1
+  },
+  {
+   "id": "attendance-updates-01",
+   "kind": "updates",
+   "statement": "이샘플의 12월 3일 출근 시각은 실제로는 9시 반이었다.",
+   "rows": [
+    "{\"date\":\"2026-12-03\",\"eventID\":\"f1bbcd88-f1bb-41bb-8bbc-f1bbcd88f1bb\",\"kind\":\"clock_in\",\"location\":\"사무실\",\"occurredAt\":\"2026-12-03T00:00:00.000Z\",\"originalDate\":null,\"originalOccurredAt\":null,\"originalTime\":null,\"person\":\"이샘플\",\"personID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"reason\":null,\"time\":\"08:42:10\",\"wasCorrected\":false}",
+    "{\"date\":\"2026-12-03\",\"eventID\":\"2e2ac0ea-2e2a-4e2a-82ac-2e2ac0ea2e2a\",\"kind\":\"clock_in\",\"location\":\"재택\",\"occurredAt\":\"2026-12-03T00:00:00.000Z\",\"originalDate\":null,\"originalOccurredAt\":null,\"originalTime\":null,\"person\":\"박예시\",\"personID\":\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\",\"reason\":null,\"time\":\"10:01:02\",\"wasCorrected\":false}"
+   ],
+   "sentences": [
+    "이샘플은 2026-12-03 08:42에 사무실에서 출근했다.",
+    "박예시는 2026-12-03 10:01에 재택에서 출근했다."
+   ],
+   "target": 0
+  },
+  {
+   "id": "attendance-unrelated-01",
+   "kind": "unrelated",
+   "statement": "박예시는 12월 4일에 반차를 쓸 예정이다.",
+   "rows": [
+    "{\"date\":\"2026-12-03\",\"eventID\":\"2e2ac0ea-2e2a-4e2a-82ac-2e2ac0ea2e2a\",\"kind\":\"clock_in\",\"location\":\"재택\",\"occurredAt\":\"2026-12-03T00:00:00.000Z\",\"originalDate\":null,\"originalOccurredAt\":null,\"originalTime\":null,\"person\":\"박예시\",\"personID\":\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\",\"reason\":null,\"time\":\"10:01:02\",\"wasCorrected\":false}",
+    "{\"date\":\"2026-12-03\",\"eventID\":\"f1bbcd88-f1bb-41bb-8bbc-f1bbcd88f1bb\",\"kind\":\"clock_in\",\"location\":\"사무실\",\"occurredAt\":\"2026-12-03T00:00:00.000Z\",\"originalDate\":null,\"originalOccurredAt\":null,\"originalTime\":null,\"person\":\"이샘플\",\"personID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"reason\":null,\"time\":\"08:42:10\",\"wasCorrected\":false}"
+   ],
+   "sentences": [
+    "박예시는 2026-12-03 10:01에 재택에서 출근했다.",
+    "이샘플은 2026-12-03 08:42에 사무실에서 출근했다."
+   ],
+   "target": -1
+  },
+  {
+   "id": "person-same-01",
+   "kind": "same",
+   "statement": "박예시는 퇴사했다.",
+   "rows": [
+    "{\"email\":\"sample@example.com\",\"employmentStatus\":\"active\",\"handle\":\"@이샘플\",\"isAdmin\":false,\"kind\":\"member\",\"mention\":\"@이샘플\",\"name\":\"이샘플\",\"personID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\"}",
+    "{\"email\":\"park@example.com\",\"employmentStatus\":\"departed\",\"handle\":\"@박예시\",\"isAdmin\":false,\"kind\":\"member\",\"mention\":\"@박예시\",\"name\":\"박예시\",\"personID\":\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\"}",
+    "{\"email\":\"choi@example.com\",\"employmentStatus\":\"active\",\"handle\":\"@최견본\",\"isAdmin\":true,\"kind\":\"member\",\"mention\":\"@최견본\",\"name\":\"최견본\",\"personID\":\"daa66d13-daa6-4aa6-8a66-daa66d13daa6\"}"
+   ],
+   "sentences": [
+    "이샘플의 이메일은 sample@example.com이고 재직 중이며 관리자 권한이 없다.",
+    "박예시의 이메일은 park@example.com이고 퇴사이며 관리자 권한이 없다.",
+    "최견본의 이메일은 choi@example.com이고 재직 중이며 관리자 권한이 있다."
+   ],
+   "target": 1
+  },
+  {
+   "id": "person-same-02",
+   "kind": "same",
+   "statement": "최견본은 관리자 권한을 갖고 있다.",
+   "rows": [
+    "최견본은 오후 6시 이후에는 메신저를 보지 않는다.",
+    "{\"email\":\"choi@example.com\",\"employmentStatus\":\"active\",\"handle\":\"@최견본\",\"isAdmin\":true,\"kind\":\"member\",\"mention\":\"@최견본\",\"name\":\"최견본\",\"personID\":\"daa66d13-daa6-4aa6-8a66-daa66d13daa6\"}",
+    "{\"email\":\"sample@example.com\",\"employmentStatus\":\"active\",\"handle\":\"@이샘플\",\"isAdmin\":false,\"kind\":\"member\",\"mention\":\"@이샘플\",\"name\":\"이샘플\",\"personID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\"}"
+   ],
+   "sentences": [
+    "최견본은 오후 6시 이후에는 메신저를 보지 않는다.",
+    "최견본의 이메일은 choi@example.com이고 재직 중이며 관리자 권한이 있다.",
+    "이샘플의 이메일은 sample@example.com이고 재직 중이며 관리자 권한이 없다."
+   ],
+   "target": 1
+  },
+  {
+   "id": "person-same-03",
+   "kind": "same",
+   "statement": "이샘플의 메일 주소는 sample@example.com이다.",
+   "rows": [
+    "{\"email\":\"park@example.com\",\"employmentStatus\":\"departed\",\"handle\":\"@박예시\",\"isAdmin\":false,\"kind\":\"member\",\"mention\":\"@박예시\",\"name\":\"박예시\",\"personID\":\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\"}",
+    "{\"email\":\"sample@example.com\",\"employmentStatus\":\"active\",\"handle\":\"@이샘플\",\"isAdmin\":false,\"kind\":\"member\",\"mention\":\"@이샘플\",\"name\":\"이샘플\",\"personID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\"}"
+   ],
+   "sentences": [
+    "박예시의 이메일은 park@example.com이고 퇴사이며 관리자 권한이 없다.",
+    "이샘플의 이메일은 sample@example.com이고 재직 중이며 관리자 권한이 없다."
+   ],
+   "target": 1
+  },
+  {
+   "id": "person-updates-01",
+   "kind": "updates",
+   "statement": "박예시가 다시 입사해서 지금은 재직 중이다.",
+   "rows": [
+    "{\"email\":\"park@example.com\",\"employmentStatus\":\"departed\",\"handle\":\"@박예시\",\"isAdmin\":false,\"kind\":\"member\",\"mention\":\"@박예시\",\"name\":\"박예시\",\"personID\":\"3c6ef362-3c6e-4c6e-86ef-3c6ef3623c6e\"}",
+    "{\"email\":\"choi@example.com\",\"employmentStatus\":\"active\",\"handle\":\"@최견본\",\"isAdmin\":true,\"kind\":\"member\",\"mention\":\"@최견본\",\"name\":\"최견본\",\"personID\":\"daa66d13-daa6-4aa6-8a66-daa66d13daa6\"}"
+   ],
+   "sentences": [
+    "박예시의 이메일은 park@example.com이고 퇴사이며 관리자 권한이 없다.",
+    "최견본의 이메일은 choi@example.com이고 재직 중이며 관리자 권한이 있다."
+   ],
+   "target": 0
+  },
+  {
+   "id": "person-unrelated-01",
+   "kind": "unrelated",
+   "statement": "최견본은 디자인팀 소속이다.",
+   "rows": [
+    "{\"email\":\"choi@example.com\",\"employmentStatus\":\"active\",\"handle\":\"@최견본\",\"isAdmin\":true,\"kind\":\"member\",\"mention\":\"@최견본\",\"name\":\"최견본\",\"personID\":\"daa66d13-daa6-4aa6-8a66-daa66d13daa6\"}",
+    "{\"email\":\"sample@example.com\",\"employmentStatus\":\"active\",\"handle\":\"@이샘플\",\"isAdmin\":false,\"kind\":\"member\",\"mention\":\"@이샘플\",\"name\":\"이샘플\",\"personID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\"}"
+   ],
+   "sentences": [
+    "최견본의 이메일은 choi@example.com이고 재직 중이며 관리자 권한이 있다.",
+    "이샘플의 이메일은 sample@example.com이고 재직 중이며 관리자 권한이 없다."
+   ],
+   "target": -1
+  },
+  {
+   "id": "opportunity-same-01",
+   "kind": "same",
+   "statement": "한빛상사 연간 라이선스 거래는 제안 단계이고 1200만 원짜리다.",
+   "rows": [
+    "{\"amount\":{\"amount\":3000000,\"currency\":\"KRW\"},\"business\":\"베타랩\",\"contactID\":\"\",\"description\":\"\",\"expectedCloseAt\":\"\",\"expectedCloseTimeZone\":\"\",\"fundingRecordID\":\"\",\"importance\":\"medium\",\"lostReason\":\"\",\"opportunityID\":\"a708a7ae-a708-4708-808a-a708a7aea708\",\"organizationID\":\"4540215f-4540-4540-8402-4540215f4540\",\"ownerPersonID\":\"\",\"pipeline\":\"e3779b10-e377-4377-8779-e3779b10e377\",\"settledAmount\":null,\"stage\":\"lead\",\"stageChangedAt\":\"2026-11-28T09:00:00+00:00\",\"stagePosition\":0,\"title\":\"누리병원 도입 상담\"}",
+    "{\"amount\":{\"amount\":12000000,\"currency\":\"KRW\"},\"business\":\"베타랩\",\"contactID\":\"\",\"description\":\"\",\"expectedCloseAt\":\"2026-12-20T00:00:00+09:00\",\"expectedCloseTimeZone\":\"Asia/Seoul\",\"fundingRecordID\":\"\",\"importance\":\"medium\",\"lostReason\":\"\",\"opportunityID\":\"cc623a9b-cc62-4c62-8623-cc623a9bcc62\",\"organizationID\":\"6a99b44c-6a99-4a99-899b-6a99b44c6a99\",\"ownerPersonID\":\"\",\"pipeline\":\"08d12dfd-08d1-48d1-8d12-08d12dfd08d1\",\"settledAmount\":null,\"stage\":\"proposal\",\"stageChangedAt\":\"2026-11-28T09:00:00+00:00\",\"stagePosition\":0,\"title\":\"한빛상사 연간 라이선스\"}",
+    "{\"amount\":{\"amount\":4500000,\"currency\":\"KRW\"},\"business\":\"베타랩\",\"contactID\":\"\",\"description\":\"\",\"expectedCloseAt\":\"\",\"expectedCloseTimeZone\":\"\",\"fundingRecordID\":\"\",\"importance\":\"medium\",\"lostReason\":\"\",\"opportunityID\":\"81af14c1-81af-41af-8af1-81af14c181af\",\"organizationID\":\"1fe68e72-1fe6-4fe6-8e68-1fe68e721fe6\",\"ownerPersonID\":\"\",\"pipeline\":\"be1e0823-be1e-4e1e-81e0-be1e0823be1e\",\"settledAmount\":null,\"stage\":\"won\",\"stageChangedAt\":\"2026-11-28T09:00:00+00:00\",\"stagePosition\":0,\"title\":\"다온학원 교육 패키지\"}"
+   ],
+   "sentences": [
+    "거래 '누리병원 도입 상담'(베타랩)는 리드 단계이고 금액은 3,000,000원이다.",
+    "거래 '한빛상사 연간 라이선스'(베타랩)는 제안 단계이고 금액은 12,000,000원, 마감 예정일은 2026-12-20이다.",
+    "거래 '다온학원 교육 패키지'(베타랩)는 성사 단계이고 금액은 4,500,000원이다."
+   ],
+   "target": 1
+  },
+  {
+   "id": "opportunity-same-02",
+   "kind": "same",
+   "statement": "다온학원 교육 패키지 거래는 450만 원에 성사됐다.",
+   "rows": [
+    "{\"amount\":{\"amount\":12000000,\"currency\":\"KRW\"},\"business\":\"베타랩\",\"contactID\":\"\",\"description\":\"\",\"expectedCloseAt\":\"2026-12-20T00:00:00+09:00\",\"expectedCloseTimeZone\":\"Asia/Seoul\",\"fundingRecordID\":\"\",\"importance\":\"medium\",\"lostReason\":\"\",\"opportunityID\":\"cc623a9b-cc62-4c62-8623-cc623a9bcc62\",\"organizationID\":\"6a99b44c-6a99-4a99-899b-6a99b44c6a99\",\"ownerPersonID\":\"\",\"pipeline\":\"08d12dfd-08d1-48d1-8d12-08d12dfd08d1\",\"settledAmount\":null,\"stage\":\"proposal\",\"stageChangedAt\":\"2026-11-28T09:00:00+00:00\",\"stagePosition\":0,\"title\":\"한빛상사 연간 라이선스\"}",
+    "{\"amount\":{\"amount\":4500000,\"currency\":\"KRW\"},\"business\":\"베타랩\",\"contactID\":\"\",\"description\":\"\",\"expectedCloseAt\":\"\",\"expectedCloseTimeZone\":\"\",\"fundingRecordID\":\"\",\"importance\":\"medium\",\"lostReason\":\"\",\"opportunityID\":\"81af14c1-81af-41af-8af1-81af14c181af\",\"organizationID\":\"1fe68e72-1fe6-4fe6-8e68-1fe68e721fe6\",\"ownerPersonID\":\"\",\"pipeline\":\"be1e0823-be1e-4e1e-81e0-be1e0823be1e\",\"settledAmount\":null,\"stage\":\"won\",\"stageChangedAt\":\"2026-11-28T09:00:00+00:00\",\"stagePosition\":0,\"title\":\"다온학원 교육 패키지\"}"
+   ],
+   "sentences": [
+    "거래 '한빛상사 연간 라이선스'(베타랩)는 제안 단계이고 금액은 12,000,000원, 마감 예정일은 2026-12-20이다.",
+    "거래 '다온학원 교육 패키지'(베타랩)는 성사 단계이고 금액은 4,500,000원이다."
+   ],
+   "target": 1
+  },
+  {
+   "id": "opportunity-updates-01",
+   "kind": "updates",
+   "statement": "누리병원 도입 상담은 무산됐다.",
+   "rows": [
+    "{\"amount\":{\"amount\":3000000,\"currency\":\"KRW\"},\"business\":\"베타랩\",\"contactID\":\"\",\"description\":\"\",\"expectedCloseAt\":\"\",\"expectedCloseTimeZone\":\"\",\"fundingRecordID\":\"\",\"importance\":\"medium\",\"lostReason\":\"\",\"opportunityID\":\"a708a7ae-a708-4708-808a-a708a7aea708\",\"organizationID\":\"4540215f-4540-4540-8402-4540215f4540\",\"ownerPersonID\":\"\",\"pipeline\":\"e3779b10-e377-4377-8779-e3779b10e377\",\"settledAmount\":null,\"stage\":\"lead\",\"stageChangedAt\":\"2026-11-28T09:00:00+00:00\",\"stagePosition\":0,\"title\":\"누리병원 도입 상담\"}",
+    "{\"amount\":{\"amount\":12000000,\"currency\":\"KRW\"},\"business\":\"베타랩\",\"contactID\":\"\",\"description\":\"\",\"expectedCloseAt\":\"2026-12-20T00:00:00+09:00\",\"expectedCloseTimeZone\":\"Asia/Seoul\",\"fundingRecordID\":\"\",\"importance\":\"medium\",\"lostReason\":\"\",\"opportunityID\":\"cc623a9b-cc62-4c62-8623-cc623a9bcc62\",\"organizationID\":\"6a99b44c-6a99-4a99-899b-6a99b44c6a99\",\"ownerPersonID\":\"\",\"pipeline\":\"08d12dfd-08d1-48d1-8d12-08d12dfd08d1\",\"settledAmount\":null,\"stage\":\"proposal\",\"stageChangedAt\":\"2026-11-28T09:00:00+00:00\",\"stagePosition\":0,\"title\":\"한빛상사 연간 라이선스\"}"
+   ],
+   "sentences": [
+    "거래 '누리병원 도입 상담'(베타랩)는 리드 단계이고 금액은 3,000,000원이다.",
+    "거래 '한빛상사 연간 라이선스'(베타랩)는 제안 단계이고 금액은 12,000,000원, 마감 예정일은 2026-12-20이다."
+   ],
+   "target": 0
+  },
+  {
+   "id": "opportunity-extends-01",
+   "kind": "extends",
+   "statement": "한빛상사는 라이선스 계약에서 3년 약정을 원한다.",
+   "rows": [
+    "{\"amount\":{\"amount\":12000000,\"currency\":\"KRW\"},\"business\":\"베타랩\",\"contactID\":\"\",\"description\":\"\",\"expectedCloseAt\":\"2026-12-20T00:00:00+09:00\",\"expectedCloseTimeZone\":\"Asia/Seoul\",\"fundingRecordID\":\"\",\"importance\":\"medium\",\"lostReason\":\"\",\"opportunityID\":\"cc623a9b-cc62-4c62-8623-cc623a9bcc62\",\"organizationID\":\"6a99b44c-6a99-4a99-899b-6a99b44c6a99\",\"ownerPersonID\":\"\",\"pipeline\":\"08d12dfd-08d1-48d1-8d12-08d12dfd08d1\",\"settledAmount\":null,\"stage\":\"proposal\",\"stageChangedAt\":\"2026-11-28T09:00:00+00:00\",\"stagePosition\":0,\"title\":\"한빛상사 연간 라이선스\"}",
+    "{\"amount\":{\"amount\":4500000,\"currency\":\"KRW\"},\"business\":\"베타랩\",\"contactID\":\"\",\"description\":\"\",\"expectedCloseAt\":\"\",\"expectedCloseTimeZone\":\"\",\"fundingRecordID\":\"\",\"importance\":\"medium\",\"lostReason\":\"\",\"opportunityID\":\"81af14c1-81af-41af-8af1-81af14c181af\",\"organizationID\":\"1fe68e72-1fe6-4fe6-8e68-1fe68e721fe6\",\"ownerPersonID\":\"\",\"pipeline\":\"be1e0823-be1e-4e1e-81e0-be1e0823be1e\",\"settledAmount\":null,\"stage\":\"won\",\"stageChangedAt\":\"2026-11-28T09:00:00+00:00\",\"stagePosition\":0,\"title\":\"다온학원 교육 패키지\"}"
+   ],
+   "sentences": [
+    "거래 '한빛상사 연간 라이선스'(베타랩)는 제안 단계이고 금액은 12,000,000원, 마감 예정일은 2026-12-20이다.",
+    "거래 '다온학원 교육 패키지'(베타랩)는 성사 단계이고 금액은 4,500,000원이다."
+   ],
+   "target": 0
+  },
+  {
+   "id": "opportunity-unrelated-01",
+   "kind": "unrelated",
+   "statement": "누리병원 원장님은 다음 달에 학회에 간다.",
+   "rows": [
+    "{\"amount\":{\"amount\":12000000,\"currency\":\"KRW\"},\"business\":\"베타랩\",\"contactID\":\"\",\"description\":\"\",\"expectedCloseAt\":\"2026-12-20T00:00:00+09:00\",\"expectedCloseTimeZone\":\"Asia/Seoul\",\"fundingRecordID\":\"\",\"importance\":\"medium\",\"lostReason\":\"\",\"opportunityID\":\"cc623a9b-cc62-4c62-8623-cc623a9bcc62\",\"organizationID\":\"6a99b44c-6a99-4a99-899b-6a99b44c6a99\",\"ownerPersonID\":\"\",\"pipeline\":\"08d12dfd-08d1-48d1-8d12-08d12dfd08d1\",\"settledAmount\":null,\"stage\":\"proposal\",\"stageChangedAt\":\"2026-11-28T09:00:00+00:00\",\"stagePosition\":0,\"title\":\"한빛상사 연간 라이선스\"}",
+    "{\"amount\":{\"amount\":4500000,\"currency\":\"KRW\"},\"business\":\"베타랩\",\"contactID\":\"\",\"description\":\"\",\"expectedCloseAt\":\"\",\"expectedCloseTimeZone\":\"\",\"fundingRecordID\":\"\",\"importance\":\"medium\",\"lostReason\":\"\",\"opportunityID\":\"81af14c1-81af-41af-8af1-81af14c181af\",\"organizationID\":\"1fe68e72-1fe6-4fe6-8e68-1fe68e721fe6\",\"ownerPersonID\":\"\",\"pipeline\":\"be1e0823-be1e-4e1e-81e0-be1e0823be1e\",\"settledAmount\":null,\"stage\":\"won\",\"stageChangedAt\":\"2026-11-28T09:00:00+00:00\",\"stagePosition\":0,\"title\":\"다온학원 교육 패키지\"}"
+   ],
+   "sentences": [
+    "거래 '한빛상사 연간 라이선스'(베타랩)는 제안 단계이고 금액은 12,000,000원, 마감 예정일은 2026-12-20이다.",
+    "거래 '다온학원 교육 패키지'(베타랩)는 성사 단계이고 금액은 4,500,000원이다."
+   ],
+   "target": -1
+  },
+  {
+   "id": "activity-same-01",
+   "kind": "same",
+   "statement": "12월 8일 오후 2시에 한빛상사 본사에서 계약 조건 미팅이 있다.",
+   "rows": [
+    "이샘플은 매주 월요일 주간회의에 참석한다.",
+    "{\"activityID\":\"98c47536-98c4-48c4-8c47-98c4753698c4\",\"business\":\"베타랩\",\"contactID\":\"\",\"content\":\"\",\"createdAt\":\"2026-11-25T01:00:00+00:00\",\"endsAt\":\"2026-12-10T10:30:00+09:00\",\"isEvent\":true,\"isWholeDay\":false,\"kind\":\"데모\",\"location\":\"\",\"notifyMinutesBefore\":null,\"occurredAt\":\"2026-12-10T10:30:00+09:00\",\"opportunityID\":\"\",\"organizationID\":\"36fbeee7-36fb-46fb-8fbe-36fbeee736fb\",\"ownerPersonID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"participantIDs\":[\"9e3779b1-9e37-4e37-8377-9e3779b19e37\"],\"requesterPersonID\":\"\",\"size\":\"S\",\"startsAt\":\"2026-12-10T10:30:00+09:00\",\"taskStatus\":\"planned\",\"title\":\"누리병원 데모\",\"updatedAt\":\"2026-11-25T01:00:00+00:00\"}",
+    "{\"activityID\":\"5c5581d4-5c55-4c55-8558-5c5581d45c55\",\"business\":\"베타랩\",\"contactID\":\"\",\"content\":\"\",\"createdAt\":\"2026-11-25T01:00:00+00:00\",\"endsAt\":\"2026-12-08T14:00:00+09:00\",\"isEvent\":true,\"isWholeDay\":false,\"kind\":\"미팅\",\"location\":\"한빛상사 본사\",\"notifyMinutesBefore\":null,\"occurredAt\":\"2026-12-08T14:00:00+09:00\",\"opportunityID\":\"\",\"organizationID\":\"fa8cfb85-fa8c-4a8c-88cf-fa8cfb85fa8c\",\"ownerPersonID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"participantIDs\":[\"9e3779b1-9e37-4e37-8377-9e3779b19e37\"],\"requesterPersonID\":\"\",\"size\":\"S\",\"startsAt\":\"2026-12-08T14:00:00+09:00\",\"taskStatus\":\"planned\",\"title\":\"한빛상사 계약 조건 미팅\",\"updatedAt\":\"2026-11-25T01:00:00+00:00\"}"
+   ],
+   "sentences": [
+    "이샘플은 매주 월요일 주간회의에 참석한다.",
+    "2026-12-10 10:30에 '누리병원 데모' 데모이 잡혀 있고 상태는 예정이다.",
+    "2026-12-08 14:00에 '한빛상사 계약 조건 미팅' 미팅이 한빛상사 본사에서 잡혀 있고 상태는 예정이다."
+   ],
+   "target": 2
+  },
+  {
+   "id": "activity-same-02",
+   "kind": "same",
+   "statement": "누리병원 데모는 12월 10일 오전 10시 반이다.",
+   "rows": [
+    "{\"activityID\":\"5c5581d4-5c55-4c55-8558-5c5581d45c55\",\"business\":\"베타랩\",\"contactID\":\"\",\"content\":\"\",\"createdAt\":\"2026-11-25T01:00:00+00:00\",\"endsAt\":\"2026-12-08T14:00:00+09:00\",\"isEvent\":true,\"isWholeDay\":false,\"kind\":\"미팅\",\"location\":\"한빛상사 본사\",\"notifyMinutesBefore\":null,\"occurredAt\":\"2026-12-08T14:00:00+09:00\",\"opportunityID\":\"\",\"organizationID\":\"fa8cfb85-fa8c-4a8c-88cf-fa8cfb85fa8c\",\"ownerPersonID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"participantIDs\":[\"9e3779b1-9e37-4e37-8377-9e3779b19e37\"],\"requesterPersonID\":\"\",\"size\":\"S\",\"startsAt\":\"2026-12-08T14:00:00+09:00\",\"taskStatus\":\"planned\",\"title\":\"한빛상사 계약 조건 미팅\",\"updatedAt\":\"2026-11-25T01:00:00+00:00\"}",
+    "{\"activityID\":\"98c47536-98c4-48c4-8c47-98c4753698c4\",\"business\":\"베타랩\",\"contactID\":\"\",\"content\":\"\",\"createdAt\":\"2026-11-25T01:00:00+00:00\",\"endsAt\":\"2026-12-10T10:30:00+09:00\",\"isEvent\":true,\"isWholeDay\":false,\"kind\":\"데모\",\"location\":\"\",\"notifyMinutesBefore\":null,\"occurredAt\":\"2026-12-10T10:30:00+09:00\",\"opportunityID\":\"\",\"organizationID\":\"36fbeee7-36fb-46fb-8fbe-36fbeee736fb\",\"ownerPersonID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"participantIDs\":[\"9e3779b1-9e37-4e37-8377-9e3779b19e37\"],\"requesterPersonID\":\"\",\"size\":\"S\",\"startsAt\":\"2026-12-10T10:30:00+09:00\",\"taskStatus\":\"planned\",\"title\":\"누리병원 데모\",\"updatedAt\":\"2026-11-25T01:00:00+00:00\"}"
+   ],
+   "sentences": [
+    "2026-12-08 14:00에 '한빛상사 계약 조건 미팅' 미팅이 한빛상사 본사에서 잡혀 있고 상태는 예정이다.",
+    "2026-12-10 10:30에 '누리병원 데모' 데모이 잡혀 있고 상태는 예정이다."
+   ],
+   "target": 1
+  },
+  {
+   "id": "activity-updates-01",
+   "kind": "updates",
+   "statement": "한빛상사 계약 조건 미팅이 12월 9일로 옮겨졌다.",
+   "rows": [
+    "{\"activityID\":\"5c5581d4-5c55-4c55-8558-5c5581d45c55\",\"business\":\"베타랩\",\"contactID\":\"\",\"content\":\"\",\"createdAt\":\"2026-11-25T01:00:00+00:00\",\"endsAt\":\"2026-12-08T14:00:00+09:00\",\"isEvent\":true,\"isWholeDay\":false,\"kind\":\"미팅\",\"location\":\"한빛상사 본사\",\"notifyMinutesBefore\":null,\"occurredAt\":\"2026-12-08T14:00:00+09:00\",\"opportunityID\":\"\",\"organizationID\":\"fa8cfb85-fa8c-4a8c-88cf-fa8cfb85fa8c\",\"ownerPersonID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"participantIDs\":[\"9e3779b1-9e37-4e37-8377-9e3779b19e37\"],\"requesterPersonID\":\"\",\"size\":\"S\",\"startsAt\":\"2026-12-08T14:00:00+09:00\",\"taskStatus\":\"planned\",\"title\":\"한빛상사 계약 조건 미팅\",\"updatedAt\":\"2026-11-25T01:00:00+00:00\"}",
+    "{\"activityID\":\"98c47536-98c4-48c4-8c47-98c4753698c4\",\"business\":\"베타랩\",\"contactID\":\"\",\"content\":\"\",\"createdAt\":\"2026-11-25T01:00:00+00:00\",\"endsAt\":\"2026-12-10T10:30:00+09:00\",\"isEvent\":true,\"isWholeDay\":false,\"kind\":\"데모\",\"location\":\"\",\"notifyMinutesBefore\":null,\"occurredAt\":\"2026-12-10T10:30:00+09:00\",\"opportunityID\":\"\",\"organizationID\":\"36fbeee7-36fb-46fb-8fbe-36fbeee736fb\",\"ownerPersonID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"participantIDs\":[\"9e3779b1-9e37-4e37-8377-9e3779b19e37\"],\"requesterPersonID\":\"\",\"size\":\"S\",\"startsAt\":\"2026-12-10T10:30:00+09:00\",\"taskStatus\":\"planned\",\"title\":\"누리병원 데모\",\"updatedAt\":\"2026-11-25T01:00:00+00:00\"}"
+   ],
+   "sentences": [
+    "2026-12-08 14:00에 '한빛상사 계약 조건 미팅' 미팅이 한빛상사 본사에서 잡혀 있고 상태는 예정이다.",
+    "2026-12-10 10:30에 '누리병원 데모' 데모이 잡혀 있고 상태는 예정이다."
+   ],
+   "target": 0
+  },
+  {
+   "id": "activity-extends-01",
+   "kind": "extends",
+   "statement": "누리병원 데모에서는 예약 기능을 중점적으로 보여 주기로 했다.",
+   "rows": [
+    "{\"activityID\":\"98c47536-98c4-48c4-8c47-98c4753698c4\",\"business\":\"베타랩\",\"contactID\":\"\",\"content\":\"\",\"createdAt\":\"2026-11-25T01:00:00+00:00\",\"endsAt\":\"2026-12-10T10:30:00+09:00\",\"isEvent\":true,\"isWholeDay\":false,\"kind\":\"데모\",\"location\":\"\",\"notifyMinutesBefore\":null,\"occurredAt\":\"2026-12-10T10:30:00+09:00\",\"opportunityID\":\"\",\"organizationID\":\"36fbeee7-36fb-46fb-8fbe-36fbeee736fb\",\"ownerPersonID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"participantIDs\":[\"9e3779b1-9e37-4e37-8377-9e3779b19e37\"],\"requesterPersonID\":\"\",\"size\":\"S\",\"startsAt\":\"2026-12-10T10:30:00+09:00\",\"taskStatus\":\"planned\",\"title\":\"누리병원 데모\",\"updatedAt\":\"2026-11-25T01:00:00+00:00\"}",
+    "{\"activityID\":\"5c5581d4-5c55-4c55-8558-5c5581d45c55\",\"business\":\"베타랩\",\"contactID\":\"\",\"content\":\"\",\"createdAt\":\"2026-11-25T01:00:00+00:00\",\"endsAt\":\"2026-12-08T14:00:00+09:00\",\"isEvent\":true,\"isWholeDay\":false,\"kind\":\"미팅\",\"location\":\"한빛상사 본사\",\"notifyMinutesBefore\":null,\"occurredAt\":\"2026-12-08T14:00:00+09:00\",\"opportunityID\":\"\",\"organizationID\":\"fa8cfb85-fa8c-4a8c-88cf-fa8cfb85fa8c\",\"ownerPersonID\":\"9e3779b1-9e37-4e37-8377-9e3779b19e37\",\"participantIDs\":[\"9e3779b1-9e37-4e37-8377-9e3779b19e37\"],\"requesterPersonID\":\"\",\"size\":\"S\",\"startsAt\":\"2026-12-08T14:00:00+09:00\",\"taskStatus\":\"planned\",\"title\":\"한빛상사 계약 조건 미팅\",\"updatedAt\":\"2026-11-25T01:00:00+00:00\"}"
+   ],
+   "sentences": [
+    "2026-12-10 10:30에 '누리병원 데모' 데모이 잡혀 있고 상태는 예정이다.",
+    "2026-12-08 14:00에 '한빛상사 계약 조건 미팅' 미팅이 한빛상사 본사에서 잡혀 있고 상태는 예정이다."
+   ],
+   "target": 0
+  }
+ ]
+}
