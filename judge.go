@@ -21,7 +21,8 @@ const (
 	DefaultJudgeMargin     = 0.10
 	DefaultSameJudgeMargin = 0.25
 	DefaultImportance      = 3
-	noTargetAnswer         = "9"
+	MostJudgedCandidates   = 9
+	noTargetAnswer         = string(rune('0' + MostJudgedCandidates))
 )
 
 type Judgement struct {

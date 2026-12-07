@@ -2,12 +2,30 @@ package bluememo_test
 
 import (
 	"context"
+	"fmt"
 	"slices"
+	"sync/atomic"
 	"testing"
 	"time"
 
 	"github.com/yeomyeonggeori/bluememo"
+	"github.com/yeomyeonggeori/bluememo/bluememotest"
 )
+
+type countingEmbedder struct {
+	bluememotest.HashEmbedder
+	calls *atomic.Int64
+}
+
+func (embedder countingEmbedder) EmbedQuery(ctx context.Context, text string) ([]float32, error) {
+	embedder.calls.Add(1)
+	return embedder.HashEmbedder.EmbedQuery(ctx, text)
+}
+
+func (embedder countingEmbedder) EmbedDocuments(ctx context.Context, texts []string) ([][]float32, error) {
+	embedder.calls.Add(1)
+	return embedder.HashEmbedder.EmbedDocuments(ctx, texts)
+}
 
 type record []string
 
@@ -113,5 +131,84 @@ func TestLayersStack(t *testing.T) {
 
 	if !slices.Contains(recalled, "The office closes at 7pm.") || !slices.Contains(recalled, "Leadership meets in the office on Fridays.") {
 		t.Fatalf("a layer standing on another should read through it, got %v", recalled)
+	}
+}
+
+func TestALayeredStoreEmbedsAndJudgesEachStatementOnce(t *testing.T) {
+	calls := &atomic.Int64{}
+	counted := func(configuration *bluememo.Configuration) {
+		configuration.Embedder = countingEmbedder{calls: calls}
+	}
+	company := newFixture(t, counted)
+	company.settle(t, "회사 공지", trait("The office closes at 7pm."))
+	circle := newFixture(t, counted)
+	circle.settle(t, "서클 공지", trait("Leadership meets in the office on Fridays."))
+	person := newFixture(t, counted)
+	person.store = person.store.On(circle.store.On(company.store), record{"Task 'Office move' is due on 2026-10-01."})
+
+	calls.Store(0)
+	person.settle(t, "사무실", statement("이샘플 works from the office on Tuesdays."))
+
+	if calls.Load() != 1 || len(person.judge.Seen) != 1 {
+		t.Fatalf("a statement over three layers should be embedded once and judged once, embedded %d times and judged %d times", calls.Load(), len(person.judge.Seen))
+	}
+	for _, held := range []string{"The office closes at 7pm.", "Leadership meets in the office on Fridays.", "Task 'Office move' is due on 2026-10-01."} {
+		if !slices.Contains(person.judge.Seen[0], held) {
+			t.Fatalf("the one judgement should see every layer, missing %q in %v", held, person.judge.Seen[0])
+		}
+	}
+}
+
+func TestAStatementItsOwnStoreHoldsIsReinforcedOverALayer(t *testing.T) {
+	company := newFixture(t)
+	company.settle(t, "회사 공지", trait("The office closes at 7pm."))
+	person := newFixture(t)
+	person.settle(t, "내 습관", trait("이샘플 leaves the office at 6pm."))
+	person.store = person.store.On(company.store)
+
+	person.judge.Queue(bluememo.Judgement{Relation: bluememo.RelationSame, TargetIndex: 0, Importance: 3})
+	report := person.settle(t, "퇴근", statement("이샘플 leaves the office at 6pm every day."))
+
+	if person.judge.Seen[1][0] != "이샘플 leaves the office at 6pm." {
+		t.Fatalf("the store's own memories should come first, saw %v", person.judge.Seen[1])
+	}
+	if report.Reinforced != 1 || report.Known != 0 {
+		t.Fatalf("a statement the store itself holds should reinforce that memory, got %+v", report)
+	}
+}
+
+func TestAStatementThatUpdatesALayerIsWrittenAndLeavesTheLayerAlone(t *testing.T) {
+	company := newFixture(t)
+	company.settle(t, "회사 공지", trait("The weekly meeting is on Monday."))
+	person := newFixture(t)
+	person.store = person.store.On(company.store)
+
+	person.judge.Queue(bluememo.Judgement{Relation: bluememo.RelationUpdates, TargetIndex: 0, Importance: 3})
+	report := person.settle(t, "회의 변경", statement("The weekly meeting moved to Tuesday."))
+
+	if report.Inserted != 1 || report.Superseded != 0 {
+		t.Fatalf("a store cannot supersede what a layer beneath holds, so the statement is written beside it, got %+v", report)
+	}
+	if len(company.memories(t)) != 1 {
+		t.Fatalf("the layer beneath should be untouched, holds %v", contents(company.memories(t)))
+	}
+}
+
+func TestTheJudgeIsNeverShownMoreCandidatesThanItCanNumber(t *testing.T) {
+	company := newFixture(t)
+	person := newFixture(t)
+	held := record{}
+	for index := range 8 {
+		company.settle(t, "회사 공지", trait(fmt.Sprintf("Office rule %d applies to the office.", index)))
+		person.settle(t, "내 메모", trait(fmt.Sprintf("이샘플 note %d about the office.", index)))
+		held = append(held, fmt.Sprintf("Office record %d.", index))
+	}
+	person.store = person.store.On(company.store, held)
+
+	person.settle(t, "사무실", statement("이샘플 likes the office."))
+
+	shown := person.judge.Seen[len(person.judge.Seen)-1]
+	if len(shown) != bluememo.MostJudgedCandidates {
+		t.Fatalf("the judge numbers candidates with one digit and keeps one for none, so it should see %d, saw %d", bluememo.MostJudgedCandidates, len(shown))
 	}
 }

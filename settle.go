@@ -54,6 +54,7 @@ type pendingGroup struct {
 type candidate struct {
 	memory    Memory
 	embedding []float32
+	isBeneath bool
 }
 
 func (store *Store) Settle(ctx context.Context) (SettleReport, error) {
@@ -188,19 +189,11 @@ func (store *Store) settleProposition(ctx context.Context, group pendingGroup, p
 		return nil
 	}
 	report.Proposed++
-	isKnown, errorValue := store.isKnownBeneath(ctx, proposition.Content)
-	if errorValue != nil {
-		return errorValue
-	}
-	if isKnown {
-		report.Known++
-		return nil
-	}
 	embedding, errorValue := store.embedDocument(ctx, store.matchableText(proposition.Content, dates.occurredAt, dates.occurredUntil))
 	if errorValue != nil {
 		return errorValue
 	}
-	candidates, errorValue := store.nearestLive(ctx, embedding, SettleCandidateLimit)
+	candidates, errorValue := store.resembling(ctx, proposition.Content, embedding)
 	if errorValue != nil {
 		return errorValue
 	}
@@ -239,6 +232,13 @@ func (store *Store) applyJudgement(ctx context.Context, fresh Memory, embedding 
 	relation := judgement.Relation
 	hasTarget := judgement.TargetIndex >= 0 && judgement.TargetIndex < len(candidates)
 	if !hasTarget && relation != RelationNoise {
+		relation = RelationUnrelated
+	}
+	if hasTarget && candidates[judgement.TargetIndex].isBeneath {
+		if relation == RelationSame {
+			report.Known++
+			return nil
+		}
 		relation = RelationUnrelated
 	}
 	switch relation {
