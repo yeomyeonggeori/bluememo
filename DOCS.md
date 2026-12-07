@@ -9,7 +9,7 @@ An agent that forgets everything between conversations makes a person repeat the
 ## What it is
 
 - Three fields connect it. An embedder that answers `EmbeddingModelName() string` names its own vectors, so `EmbeddingModel` is only set when it does not, and a `Chooser` is made into the judge, so `Judge` is only set to replace that mechanism. A store opened with none of them still remembers what it is given and ranks it by wording, saying `no embedder is configured` as the reason its recall is thin.
-- One file per person. `Open` takes a path and creates the file with mode `0600`. There is no access-control model inside: whoever can open the file can read all of it, so a host that serves several people opens a different file for each one, as that person.
+- One file per person. `Open` takes a path and creates the file with `FileMode`, `0600` unless set. It gives that mode to the file and the WAL files SQLite keeps beside it each time it opens them, so a host that lets a group read a memory sets `0640` and changes nothing else. There is no access-control model inside: whoever can open the file can read all of it, so a host that serves several people opens a different file for each one, as that person.
 - One sentence per memory. A memory stands on its own: `Alex wants meeting notes in Markdown every time.` Conditions, time and source stay inside the sentence.
 - Pure Go. It depends on the standard library and `modernc.org/sqlite`. The host supplies the embedder, the language model and the judge through small interfaces.
 
@@ -463,6 +463,7 @@ Every field of `Configuration`, and what happens when it is left empty.
 | --- | --- | --- |
 | `Embedder` | none | without it, recall answers from text only, and settling, storing a file and recalling files fail with `ErrNoEmbedder` |
 | `EmbeddingModel` | `""` | the name stamped on every vector; vectors with another name do not rank |
+| `FileMode` | `0600` | the mode of the database file and its WAL files |
 | `Model` | none | required for settling (`ErrNoLanguageModel`) |
 | `Judge` | none | required for settling (`ErrNoJudge`) |
 | `RecallSources` | false | when set, `Recall` also returns the note bodies behind the memories it ranked |
