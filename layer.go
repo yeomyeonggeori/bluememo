@@ -48,30 +48,67 @@ func (store *Store) throughLayers(ctx context.Context, query string, own []Recal
 		}
 		layers = append(layers, found)
 	}
-	return interleaved(layers, limit), nil
+	return interleave(layers, limit, recalledIdentifier), nil
 }
 
-func (store *Store) isKnownBeneath(ctx context.Context, content string) (bool, error) {
-	if len(store.beneath) == 0 {
-		return false, nil
-	}
-	known, errorValue := store.throughLayers(ctx, content, nil, SettleCandidateLimit)
-	if errorValue != nil || len(known) == 0 {
-		return false, errorValue
-	}
-	contents := make([]string, len(known))
-	for index, entry := range known {
-		contents[index] = entry.Memory.Content
-	}
-	judgement, errorValue := store.configuration.Judge.Judge(ctx, content, contents)
+func (store *Store) resembling(ctx context.Context, content string, embedding []float32) ([]candidate, error) {
+	own, errorValue := store.nearestLive(ctx, embedding, SettleCandidateLimit)
 	if errorValue != nil {
-		return false, errorValue
+		return nil, errorValue
 	}
-	return judgement.Relation == RelationSame && judgement.TargetIndex >= 0 && judgement.TargetIndex < len(contents), nil
+	beneath, errorValue := store.resemblingBeneath(ctx, content, embedding)
+	if errorValue != nil {
+		return nil, errorValue
+	}
+	return interleave([][]candidate{own, beneath}, MostJudgedCandidates, candidateIdentifier), nil
 }
 
-func interleaved(layers [][]RecalledMemory, limit int) []RecalledMemory {
-	merged := []RecalledMemory{}
+func (store *Store) resemblingBeneath(ctx context.Context, content string, embedding []float32) ([]candidate, error) {
+	layers := make([][]candidate, 0, len(store.beneath))
+	for _, layer := range store.beneath {
+		found, errorValue := store.resemblingIn(ctx, layer, content, embedding)
+		if errorValue != nil {
+			return nil, errorValue
+		}
+		layers = append(layers, markedBeneath(found))
+	}
+	return interleave(layers, SettleCandidateLimit, candidateIdentifier), nil
+}
+
+func (store *Store) resemblingIn(ctx context.Context, layer Known, content string, embedding []float32) ([]candidate, error) {
+	if held, isStore := layer.(*Store); isStore && held.configuration.EmbeddingModel == store.configuration.EmbeddingModel {
+		return held.resembling(ctx, content, embedding)
+	}
+	found, errorValue := layer.Search(ctx, content, SettleCandidateLimit)
+	if errorValue != nil {
+		return nil, errorValue
+	}
+	candidates := make([]candidate, len(found))
+	for index, entry := range found {
+		candidates[index] = candidate{memory: entry.Memory}
+	}
+	return candidates, nil
+}
+
+func markedBeneath(candidates []candidate) []candidate {
+	marked := make([]candidate, len(candidates))
+	for index, held := range candidates {
+		held.isBeneath = true
+		marked[index] = held
+	}
+	return marked
+}
+
+func candidateIdentifier(held candidate) string {
+	return held.memory.MemoryID
+}
+
+func recalledIdentifier(entry RecalledMemory) string {
+	return entry.Memory.MemoryID
+}
+
+func interleave[Entry any](layers [][]Entry, limit int, identify func(Entry) string) []Entry {
+	merged := []Entry{}
 	seen := map[string]bool{}
 	for rank := 0; len(merged) < limit; rank++ {
 		hasMore := false
@@ -80,12 +117,12 @@ func interleaved(layers [][]RecalledMemory, limit int) []RecalledMemory {
 				continue
 			}
 			hasMore = true
-			entry := layer[rank]
-			if seen[entry.Memory.MemoryID] || len(merged) >= limit {
+			identifier := identify(layer[rank])
+			if seen[identifier] || len(merged) >= limit {
 				continue
 			}
-			seen[entry.Memory.MemoryID] = true
-			merged = append(merged, entry)
+			seen[identifier] = true
+			merged = append(merged, layer[rank])
 		}
 		if !hasMore {
 			break
