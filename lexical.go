@@ -30,14 +30,7 @@ func rankByOverlap(query string, texts []string, depth int) []int {
 	}
 	matching := []scored{}
 	for index, text := range texts {
-		textBigrams := characterBigrams(text)
-		overlap := 0
-		for bigram := range queryBigrams {
-			if textBigrams[bigram] {
-				overlap++
-			}
-		}
-		if overlap > 0 {
+		if overlap := sharedBigramCount(queryBigrams, text); overlap > 0 {
 			matching = append(matching, scored{index: index, overlap: overlap})
 		}
 	}
@@ -52,6 +45,17 @@ func rankByOverlap(query string, texts []string, depth int) []int {
 		indexes = append(indexes, entry.index)
 	}
 	return indexes
+}
+
+func sharedBigramCount(queryBigrams map[string]bool, text string) int {
+	textBigrams := characterBigrams(text)
+	shared := 0
+	for bigram := range queryBigrams {
+		if textBigrams[bigram] {
+			shared++
+		}
+	}
+	return shared
 }
 
 func characterBigrams(text string) map[string]bool {

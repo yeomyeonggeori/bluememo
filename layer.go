@@ -3,6 +3,7 @@ package bluememo
 import (
 	"context"
 	"slices"
+	"sort"
 	"strings"
 )
 
@@ -60,19 +61,34 @@ func (store *Store) resembling(ctx context.Context, content string, embedding []
 	if errorValue != nil {
 		return nil, errorValue
 	}
-	return interleave([][]candidate{own, beneath}, MostJudgedCandidates, candidateIdentifier), nil
+	return append(own, closestInWording(content, beneath, MostJudgedCandidates-len(own))...), nil
 }
 
 func (store *Store) resemblingBeneath(ctx context.Context, content string, embedding []float32) ([]candidate, error) {
 	layers := make([][]candidate, 0, len(store.beneath))
+	offeredCount := 0
 	for _, layer := range store.beneath {
 		found, errorValue := store.resemblingIn(ctx, layer, content, embedding)
 		if errorValue != nil {
 			return nil, errorValue
 		}
 		layers = append(layers, markedBeneath(found))
+		offeredCount += len(found)
 	}
-	return interleave(layers, SettleCandidateLimit, candidateIdentifier), nil
+	return interleave(layers, offeredCount, candidateIdentifier), nil
+}
+
+func closestInWording(content string, offered []candidate, limit int) []candidate {
+	contentBigrams := characterBigrams(content)
+	shared := make(map[string]int, len(offered))
+	for _, held := range offered {
+		shared[held.memory.MemoryID] = sharedBigramCount(contentBigrams, held.memory.Content)
+	}
+	ordered := slices.Clone(offered)
+	sort.SliceStable(ordered, func(left int, right int) bool {
+		return shared[ordered[left].memory.MemoryID] > shared[ordered[right].memory.MemoryID]
+	})
+	return ordered[:min(limit, len(ordered))]
 }
 
 func (store *Store) resemblingIn(ctx context.Context, layer Known, content string, embedding []float32) ([]candidate, error) {
