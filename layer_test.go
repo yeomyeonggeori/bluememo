@@ -212,3 +212,31 @@ func TestTheJudgeIsNeverShownMoreCandidatesThanItCanNumber(t *testing.T) {
 		t.Fatalf("the judge numbers candidates with one digit and keeps one for none, so it should see %d, saw %d", bluememo.MostJudgedCandidates, len(shown))
 	}
 }
+
+func TestARecordRowNearTheStatementIsShownHoweverManyCirclesSitAbove(t *testing.T) {
+	company := newFixture(t)
+	for index := range 3 {
+		company.settle(t, "회사 공지", trait(fmt.Sprintf("Company rule %d is posted in the lobby.", index)))
+	}
+	layers := []bluememo.Known{}
+	for circle := range 4 {
+		held := newFixture(t)
+		for index := range 3 {
+			held.settle(t, "서클 공지", trait(fmt.Sprintf("Circle %d keeps note %d about lunch.", circle, index)))
+		}
+		layers = append(layers, held.store)
+	}
+	answered := record{"{\"content\":\"요금제 개편 가격 페이지 반영\",\"endDate\":\"2026-12-04\",\"status\":\"in_progress\"}"}
+	person := newFixture(t)
+	for index := range 5 {
+		person.settle(t, "내 메모", trait(fmt.Sprintf("이샘플 keeps personal note %d.", index)))
+	}
+	person.store = person.store.On(append(append(layers, company.store), answered)...)
+
+	person.settle(t, "마감", statement("요금제 개편 가격 페이지 반영은 12월 4일 마감이다."))
+
+	shown := person.judge.Seen[len(person.judge.Seen)-1]
+	if !slices.Contains(shown, answered[0]) {
+		t.Fatalf("the row the statement restates should reach the judge whatever sits above it, saw %v", shown)
+	}
+}
