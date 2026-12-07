@@ -311,7 +311,7 @@ func (store *Store) On(beneath ...Known) *Store
 func (store *Store) Search(ctx context.Context, query string, limit int) ([]RecalledMemory, error)
 ```
 
-A person's memory rarely stands alone: a team knows things, a company knows more, and the host may keep records that already hold some of what a person says. `On` stands a store on those layers. A sentence a layer already knows is not written again, and a recall reads through every layer with the store's own memories first. A layer is anything that answers `Search`, including another store, which may stand on layers of its own, and a host's record that is no store at all. `Search` is recall without its side effects: nothing beneath is reinforced by being read through.
+A person's memory rarely stands alone: a team knows things, a company knows more, and the host may keep records that already hold some of what a person says. `On` stands a store on those layers. A sentence a layer already knows is not written again, and a recall reads through every layer with the store's own memories first. A layer is anything that answers `Search`, including another store, which may stand on layers of its own, and a host's record that is no store at all. `Statements` is such a layer for sentences a host holds only for a while, ranked by wording. `Search` is recall without its side effects: nothing beneath is reinforced by being read through.
 
 Only the top store is written to or forgotten from. The layered store shares its database with the one it came from, so closing either closes both. A store on nothing behaves exactly as it does without `On`.
 
