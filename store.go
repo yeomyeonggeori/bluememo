@@ -13,7 +13,6 @@ import (
 	"time"
 
 	"github.com/yeomyeonggeori/bluememo/migrations"
-	_ "modernc.org/sqlite"
 )
 
 const (
